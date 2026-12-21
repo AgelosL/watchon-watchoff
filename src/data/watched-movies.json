@@ -1,0 +1,162 @@
+[
+  {
+    "last_updated_at": "2024-11-03T22:14:01.000Z",
+    "last_watched_at": "2023-05-12T20:00:00.000Z",
+    "movie": {
+      "ids": {
+        "imdb": "tt26224944",
+        "plex": {
+          "guid": "63c42ae1137f98a5f8b894da",
+          "slug": "psycho-pass-providence-2023"
+        },
+        "slug": "psycho-pass-providence-2023",
+        "tmdb": 1012652,
+        "trakt": 813945
+      },
+      "year": 2023,
+      "title": "Psycho-Pass: Providence"
+    },
+    "plays": 1,
+    "total_count": 8
+  },
+  {
+    "last_updated_at": "2024-10-31T19:50:26.000Z",
+    "last_watched_at": "2020-03-27T20:00:00.000Z",
+    "movie": {
+      "ids": {
+        "imdb": "tt11433874",
+        "plex": {
+          "guid": "5e1625be91c2030041200925",
+          "slug": "psycho-pass-3-first-inspector"
+        },
+        "slug": "psycho-pass-3-first-inspector-2020",
+        "tmdb": 655431,
+        "trakt": 489714
+      },
+      "year": 2020,
+      "title": "Psycho-Pass 3: First Inspector"
+    },
+    "plays": 1,
+    "total_count": 8
+  },
+  {
+    "last_updated_at": "2024-11-03T22:14:12.000Z",
+    "last_watched_at": "2019-03-18T20:00:00.000Z",
+    "movie": {
+      "ids": {
+        "imdb": "tt11078522",
+        "plex": {
+          "guid": "5d777099594b2b001e74df2d",
+          "slug": "psycho-pass-sinners-of-the-system-case-3-onshuu-no-kanata-ni"
+        },
+        "slug": "psycho-pass-sinners-of-the-system-case-3-on-the-other-side-of-love-and-hate-2019",
+        "tmdb": 559566,
+        "trakt": 410491
+      },
+      "year": 2019,
+      "title": "Psycho-Pass: Sinners of the System - Case.3 On the Other Side of Love and Hate"
+    },
+    "plays": 1,
+    "total_count": 8
+  },
+  {
+    "last_updated_at": "2024-11-03T22:14:06.000Z",
+    "last_watched_at": "2019-02-15T20:00:00.000Z",
+    "movie": {
+      "ids": {
+        "imdb": "tt11078434",
+        "plex": {
+          "guid": "5d777099ad5437001f826789",
+          "slug": "psycho-pass-sinners-of-the-system-case-2-first-guardian"
+        },
+        "slug": "psycho-pass-sinners-of-the-system-case-2-first-guardian-2019",
+        "tmdb": 559562,
+        "trakt": 410086
+      },
+      "year": 2019,
+      "title": "Psycho-Pass: Sinners of the System - Case.2 First Guardian"
+    },
+    "plays": 1,
+    "total_count": 8
+  },
+  {
+    "last_updated_at": "2024-11-03T22:13:58.000Z",
+    "last_watched_at": "2019-01-25T20:00:00.000Z",
+    "movie": {
+      "ids": {
+        "imdb": "tt10443844",
+        "plex": {
+          "guid": "5d777075dd931c001e38d7ff",
+          "slug": "psycho-pass-sinners-of-the-system-case-1-crime-and-punishment"
+        },
+        "slug": "psycho-pass-sinners-of-the-system-case-1-crime-and-punishment-2019",
+        "tmdb": 510242,
+        "trakt": 393191
+      },
+      "year": 2019,
+      "title": "Psycho-Pass: Sinners of the System - Case.1 Crime and Punishment"
+    },
+    "plays": 1,
+    "total_count": 8
+  },
+  {
+    "last_updated_at": "2024-11-03T22:13:52.000Z",
+    "last_watched_at": "2015-01-09T20:00:00.000Z",
+    "movie": {
+      "ids": {
+        "imdb": "tt4219130",
+        "plex": {
+          "guid": "5d9f3c76e4fc29001eb6f18c",
+          "slug": "psycho-pass-the-movie"
+        },
+        "slug": "psycho-pass-the-movie-2015",
+        "tmdb": 296917,
+        "trakt": 194995
+      },
+      "year": 2015,
+      "title": "PSYCHO-PASS: The Movie"
+    },
+    "plays": 1,
+    "total_count": 8
+  },
+  {
+    "last_updated_at": "2026-01-17T20:14:49.000Z",
+    "last_watched_at": "1995-12-23T20:00:00.000Z",
+    "movie": {
+      "ids": {
+        "imdb": "tt0113799",
+        "plex": {
+          "guid": "5d9f357a68e4c8001fb5fcd4",
+          "slug": "memories-1995"
+        },
+        "slug": "memories-1995",
+        "tmdb": 42994,
+        "trakt": 838805
+      },
+      "year": 1995,
+      "title": "Memories"
+    },
+    "plays": 1,
+    "total_count": 8
+  },
+  {
+    "last_updated_at": "2026-04-29T20:32:13.000Z",
+    "last_watched_at": "1988-07-16T19:00:00.000Z",
+    "movie": {
+      "ids": {
+        "imdb": "tt0094625",
+        "plex": {
+          "guid": "5d77682454c0f0001f301a42",
+          "slug": "akira"
+        },
+        "slug": "akira-1988",
+        "tmdb": 149,
+        "trakt": 115
+      },
+      "year": 1988,
+      "title": "Akira"
+    },
+    "plays": 1,
+    "total_count": 8
+  }
+]

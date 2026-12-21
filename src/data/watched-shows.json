@@ -1,0 +1,4864 @@
+[
+  {
+    "plays": 60,
+    "last_watched_at": "2026-12-18T15:04:00.000Z",
+    "last_updated_at": "2026-12-18T15:04:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt26743760",
+        "plex": {
+          "guid": "63edda20eaab3bc0ed18bff2",
+          "slug": "the-apothecary-diaries"
+        },
+        "slug": "the-apothecary-diaries",
+        "tmdb": 220542,
+        "tvdb": 431162,
+        "trakt": 202569
+      },
+      "year": 2023,
+      "title": "The Apothecary Diaries",
+      "aired_episodes": 60
+    }
+  },
+  {
+    "plays": 23,
+    "last_watched_at": "2026-12-16T16:09:00.000Z",
+    "last_updated_at": "2026-12-16T16:09:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt28313387",
+        "plex": {
+          "guid": "641f1f71e176702d3b62a646",
+          "slug": "a-returners-magic-should-be-special"
+        },
+        "slug": "a-returner-s-magic-should-be-special",
+        "tmdb": 230050,
+        "tvdb": 432815,
+        "trakt": 207143
+      },
+      "year": 2023,
+      "title": "A Returner's Magic Should Be Special",
+      "aired_episodes": 23
+    }
+  },
+  {
+    "plays": 272,
+    "last_watched_at": "2026-12-10T03:42:00.000Z",
+    "last_updated_at": "2026-12-10T03:42:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2805096",
+        "plex": {
+          "guid": "5d9c08482df347001e3aed3c",
+          "slug": "chicago-p-d"
+        },
+        "slug": "chicago-p-d",
+        "tmdb": 58841,
+        "tvdb": 269641,
+        "trakt": 58454
+      },
+      "year": 2014,
+      "title": "Chicago P.D.",
+      "aired_episodes": 272
+    }
+  },
+  {
+    "plays": 12,
+    "last_watched_at": "2026-11-25T15:26:00.000Z",
+    "last_updated_at": "2026-11-25T15:26:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt43613803",
+        "plex": {
+          "guid": "6a3cb423a3bc178d70a3b845",
+          "slug": null
+        },
+        "slug": "fool-night",
+        "tmdb": 326247,
+        "tvdb": 479566,
+        "trakt": 321007
+      },
+      "year": 2026,
+      "title": "Fool Night",
+      "aired_episodes": 12
+    }
+  },
+  {
+    "plays": 24,
+    "last_watched_at": "2026-11-25T09:10:00.000Z",
+    "last_updated_at": "2026-11-25T09:10:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt7631058",
+        "plex": {
+          "guid": "5d9c09154eefaa001f5e7cd2",
+          "slug": "the-lord-of-the-rings-the-rings-of-power"
+        },
+        "slug": "the-lord-of-the-rings-the-rings-of-power",
+        "tmdb": 84773,
+        "tvdb": 367506,
+        "trakt": 150900
+      },
+      "year": 2022,
+      "title": "The Lord of the Rings: The Rings of Power",
+      "aired_episodes": 24
+    }
+  },
+  {
+    "plays": 8,
+    "last_watched_at": "2026-11-25T09:03:00.000Z",
+    "last_updated_at": "2026-11-25T09:03:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt18224594",
+        "plex": {
+          "guid": "6224c3a8a782817fe2a9bcd1",
+          "slug": null
+        },
+        "slug": "blade-runner-2099",
+        "tmdb": 171802,
+        "tvdb": 424855,
+        "trakt": 193839
+      },
+      "year": 2026,
+      "title": "Blade Runner 2099",
+      "aired_episodes": 8
+    }
+  },
+  {
+    "plays": 19,
+    "last_watched_at": "2026-10-30T02:50:00.000Z",
+    "last_updated_at": "2026-10-30T02:50:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt19231492",
+        "plex": {
+          "guid": "5fd2a1b82de5fd002dd4c7b1",
+          "slug": "dark-matter-2024"
+        },
+        "slug": "dark-matter-2024",
+        "tmdb": 196322,
+        "tvdb": 393159,
+        "trakt": 170597
+      },
+      "year": 2024,
+      "title": "Dark Matter",
+      "aired_episodes": 19
+    }
+  },
+  {
+    "plays": 41,
+    "last_watched_at": "2026-10-22T03:27:00.000Z",
+    "last_updated_at": "2026-10-22T03:27:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt14976292",
+        "plex": {
+          "guid": "61b180048f749b300c783a36",
+          "slug": "link-click"
+        },
+        "slug": "link-click",
+        "tmdb": 123542,
+        "tvdb": 402033,
+        "trakt": 179894
+      },
+      "year": 2021,
+      "title": "LINK CLICK",
+      "aired_episodes": 41
+    }
+  },
+  {
+    "plays": 20,
+    "last_watched_at": "2026-10-20T07:31:00.000Z",
+    "last_updated_at": "2026-10-20T07:31:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt12590266",
+        "plex": {
+          "guid": "5ef5ee064e3e4f0041bd18c3",
+          "slug": "cyberpunk-edgerunners"
+        },
+        "slug": "cyberpunk-edgerunners",
+        "tmdb": 105248,
+        "tvdb": 384541,
+        "trakt": 163705
+      },
+      "year": 2022,
+      "title": "Cyberpunk: Edgerunners",
+      "aired_episodes": 20
+    }
+  },
+  {
+    "plays": 36,
+    "last_watched_at": "2026-10-15T02:43:00.000Z",
+    "last_updated_at": "2026-10-15T02:43:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt17371078",
+        "plex": {
+          "guid": "61effc8a9911a6c1eee7f3dd",
+          "slug": "the-ark"
+        },
+        "slug": "the-ark-2023",
+        "tmdb": 47663,
+        "tvdb": 415089,
+        "trakt": 195475
+      },
+      "year": 2023,
+      "title": "The Ark",
+      "aired_episodes": 36
+    }
+  },
+  {
+    "plays": 8,
+    "last_watched_at": "2026-10-05T01:57:00.000Z",
+    "last_updated_at": "2026-10-05T01:57:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt26545992",
+        "plex": {
+          "guid": "6475f4e274668225adb2c0e0",
+          "slug": "lanterns-1"
+        },
+        "slug": "lanterns",
+        "tmdb": 95350,
+        "tvdb": 376098,
+        "trakt": 157599
+      },
+      "year": 2026,
+      "title": "Lanterns",
+      "aired_episodes": 8
+    }
+  },
+  {
+    "plays": 25,
+    "last_watched_at": "2026-09-30T11:54:00.000Z",
+    "last_updated_at": "2026-09-30T11:54:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt32991344",
+        "plex": {
+          "guid": "6685abe02827a062b65d6f1a",
+          "slug": "clevatess"
+        },
+        "slug": "clevatess",
+        "tmdb": 258348,
+        "tvdb": 451793,
+        "trakt": 247331
+      },
+      "year": 2025,
+      "title": "Clevatess",
+      "aired_episodes": 25
+    }
+  },
+  {
+    "plays": 10,
+    "last_watched_at": "2026-09-28T03:53:00.000Z",
+    "last_updated_at": "2026-09-28T03:53:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt37692332",
+        "plex": {
+          "guid": "6888e951727a173b95d2446e",
+          "slug": "president-curtis"
+        },
+        "slug": "president-curtis",
+        "tmdb": 296756,
+        "tvdb": 466198,
+        "trakt": 292895
+      },
+      "year": 2026,
+      "title": "President Curtis",
+      "aired_episodes": 10
+    }
+  },
+  {
+    "plays": 1180,
+    "last_watched_at": "2026-09-27T14:39:00.000Z",
+    "last_updated_at": "2026-09-27T14:39:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0388629",
+        "plex": {
+          "guid": "5d9c084fec357c001f9ab4d8",
+          "slug": "one-piece"
+        },
+        "slug": "one-piece",
+        "tmdb": 37854,
+        "tvdb": 81797,
+        "trakt": 37696
+      },
+      "year": 1999,
+      "title": "One Piece",
+      "aired_episodes": 1180
+    }
+  },
+  {
+    "plays": 10,
+    "last_watched_at": "2026-09-25T01:18:00.000Z",
+    "last_updated_at": "2026-09-25T01:18:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt27497393",
+        "plex": {
+          "guid": "67e9368d8b8ea643cb8c9fba",
+          "slug": "stuart-fails-to-save-the-universe"
+        },
+        "slug": "stuart-fails-to-save-the-universe",
+        "tmdb": 287620,
+        "tvdb": 465664,
+        "trakt": 280856
+      },
+      "year": 2026,
+      "title": "Stuart Fails to Save the Universe",
+      "aired_episodes": 10
+    }
+  },
+  {
+    "plays": 40,
+    "last_watched_at": "2026-09-24T08:02:00.000Z",
+    "last_updated_at": "2026-09-24T08:02:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt12327578",
+        "plex": {
+          "guid": "5ec75ff037d69c0039b83267",
+          "slug": "star-trek-strange-new-worlds"
+        },
+        "slug": "star-trek-strange-new-worlds",
+        "tmdb": 103516,
+        "tvdb": 382389,
+        "trakt": 162206
+      },
+      "year": 2022,
+      "title": "Star Trek: Strange New Worlds",
+      "aired_episodes": 40
+    }
+  },
+  {
+    "plays": 25,
+    "last_watched_at": "2026-09-12T14:05:00.000Z",
+    "last_updated_at": "2026-09-12T14:05:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt21975436",
+        "plex": {
+          "guid": "62ed126ee903875a9223f1c4",
+          "slug": "kaiju-no-8-1"
+        },
+        "slug": "kaiju-no-8",
+        "tmdb": 207468,
+        "tvdb": 423075,
+        "trakt": 197270
+      },
+      "year": 2024,
+      "title": "Kaiju No. 8",
+      "aired_episodes": 23
+    }
+  },
+  {
+    "plays": 10,
+    "last_watched_at": "2026-09-08T14:25:00.000Z",
+    "last_updated_at": "2026-09-08T14:25:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt36517689",
+        "plex": {
+          "guid": "6652b02f57b38b2d9bc327ca",
+          "slug": "the-ghost-in-the-shell"
+        },
+        "slug": "the-ghost-in-the-shell",
+        "tmdb": 255358,
+        "tvdb": 450475,
+        "trakt": 241679
+      },
+      "year": 2026,
+      "title": "THE GHOST IN THE SHELL",
+      "aired_episodes": 10
+    }
+  },
+  {
+    "plays": 30,
+    "last_watched_at": "2026-09-04T02:01:00.000Z",
+    "last_updated_at": "2026-09-04T02:01:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt14688458",
+        "plex": {
+          "guid": "61b180686bfb4feb48515e07",
+          "slug": "silo"
+        },
+        "slug": "silo",
+        "tmdb": 125988,
+        "tvdb": 403245,
+        "trakt": 180770
+      },
+      "year": 2023,
+      "title": "Silo",
+      "aired_episodes": 30
+    }
+  },
+  {
+    "plays": 91,
+    "last_watched_at": "2026-07-27T03:24:00.000Z",
+    "last_updated_at": "2026-07-27T03:24:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2861424",
+        "plex": {
+          "guid": "5d9c08382192ba001f30a9c7",
+          "slug": "rick-and-morty"
+        },
+        "slug": "rick-and-morty",
+        "tmdb": 60625,
+        "tvdb": 275274,
+        "trakt": 69829
+      },
+      "year": 2013,
+      "title": "Rick and Morty",
+      "aired_episodes": 91
+    }
+  },
+  {
+    "plays": 94,
+    "last_watched_at": "2026-06-25T13:24:00.000Z",
+    "last_updated_at": "2026-06-25T13:24:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt9679542",
+        "plex": {
+          "guid": "5d9c0913ba6eb9001fbaf6ff",
+          "slug": "dr-stone"
+        },
+        "slug": "dr-stone",
+        "tmdb": 86031,
+        "tvdb": 355774,
+        "trakt": 140133
+      },
+      "year": 2019,
+      "title": "Dr. Stone",
+      "aired_episodes": 94
+    }
+  },
+  {
+    "plays": 50,
+    "last_watched_at": "2026-05-29T02:10:00.000Z",
+    "last_updated_at": "2026-05-29T02:10:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt7772588",
+        "plex": {
+          "guid": "5d9c091408fddd001f2a71c3",
+          "slug": "for-all-mankind"
+        },
+        "slug": "for-all-mankind",
+        "tmdb": 87917,
+        "tvdb": 356202,
+        "trakt": 140481
+      },
+      "year": 2019,
+      "title": "For All Mankind",
+      "aired_episodes": 50
+    }
+  },
+  {
+    "plays": 40,
+    "last_watched_at": "2026-05-20T08:07:00.000Z",
+    "last_updated_at": "2026-05-20T08:07:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1190634",
+        "plex": {
+          "guid": "5d9c08f246115600200ae0f6",
+          "slug": "the-boys"
+        },
+        "slug": "the-boys-2019",
+        "tmdb": 76479,
+        "tvdb": 355567,
+        "trakt": 139960
+      },
+      "year": 2019,
+      "title": "The Boys",
+      "aired_episodes": 40
+    }
+  },
+  {
+    "plays": 7,
+    "last_watched_at": "2026-04-14T02:43:00.000Z",
+    "last_updated_at": "2026-04-14T02:43:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt35515227",
+        "plex": {
+          "guid": "6807f9768d0f702ad2219f2d",
+          "slug": "cia-2026"
+        },
+        "slug": "cia-2026",
+        "tmdb": 289560,
+        "tvdb": 462856,
+        "trakt": 283328
+      },
+      "year": 2026,
+      "title": "CIA",
+      "aired_episodes": 22
+    }
+  },
+  {
+    "plays": 25,
+    "last_watched_at": "2026-03-29T15:09:00.000Z",
+    "last_updated_at": "2026-03-29T15:09:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt13911284",
+        "plex": {
+          "guid": "601054c201c24b002b7025e0",
+          "slug": "hells-paradise"
+        },
+        "slug": "hell-s-paradise",
+        "tmdb": 117465,
+        "tvdb": 402474,
+        "trakt": 181120
+      },
+      "year": 2023,
+      "title": "Hell's Paradise",
+      "aired_episodes": 25
+    }
+  },
+  {
+    "plays": 62,
+    "last_watched_at": "2026-03-28T15:10:00.000Z",
+    "last_updated_at": "2026-03-28T15:10:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt12063450",
+        "plex": {
+          "guid": "5e1b0c604c78f7003eaab1c8",
+          "slug": "to-your-eternity"
+        },
+        "slug": "to-your-eternity",
+        "tmdb": 97525,
+        "tvdb": 375271,
+        "trakt": 159569
+      },
+      "year": 2021,
+      "title": "To Your Eternity",
+      "aired_episodes": 62
+    }
+  },
+  {
+    "plays": 10,
+    "last_watched_at": "2026-03-12T06:08:00.000Z",
+    "last_updated_at": "2026-03-12T06:08:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt8622160",
+        "plex": {
+          "guid": "6426d5438debdad08445123d",
+          "slug": "star-trek-starfleet-academy"
+        },
+        "slug": "star-trek-starfleet-academy",
+        "tmdb": 223530,
+        "tvdb": 433120,
+        "trakt": 203632
+      },
+      "year": 2026,
+      "title": "Star Trek: Starfleet Academy",
+      "aired_episodes": 10
+    }
+  },
+  {
+    "plays": 16,
+    "last_watched_at": "2026-03-10T08:06:00.000Z",
+    "last_updated_at": "2026-03-10T08:06:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt11737520",
+        "plex": {
+          "guid": "5f7c9b1c9b958e00415de6bb",
+          "slug": "one-piece-2023"
+        },
+        "slug": "one-piece-2023",
+        "tmdb": 111110,
+        "tvdb": 392276,
+        "trakt": 184618
+      },
+      "year": 2023,
+      "title": "ONE PIECE",
+      "aired_episodes": 16
+    }
+  },
+  {
+    "plays": 15,
+    "last_watched_at": "2026-03-05T11:36:00.000Z",
+    "last_updated_at": "2026-03-05T11:36:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt14824792",
+        "plex": {
+          "guid": "627e76a87d645e56a1cb3080",
+          "slug": "ted"
+        },
+        "slug": "ted",
+        "tmdb": 201834,
+        "tvdb": 404604,
+        "trakt": 195458
+      },
+      "year": 2024,
+      "title": "ted",
+      "aired_episodes": 15
+    }
+  },
+  {
+    "plays": 6,
+    "last_watched_at": "2026-02-23T03:33:00.000Z",
+    "last_updated_at": "2026-02-23T03:33:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt27497448",
+        "plex": {
+          "guid": "643cbf9ec1962a0897b7f6dd",
+          "slug": "a-knight-of-the-seven-kingdoms"
+        },
+        "slug": "a-knight-of-the-seven-kingdoms",
+        "tmdb": 224372,
+        "tvdb": 433631,
+        "trakt": 204141
+      },
+      "year": 2026,
+      "title": "A Knight of the Seven Kingdoms",
+      "aired_episodes": 6
+    }
+  },
+  {
+    "plays": 6,
+    "last_watched_at": "2026-01-19T21:45:00.000Z",
+    "last_updated_at": "2026-01-19T21:45:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt35889803",
+        "plex": {
+          "guid": "6930e9bb5f235c554ab10c8e",
+          "slug": "rififi"
+        },
+        "slug": "rififi",
+        "tmdb": 306114,
+        "tvdb": 471532,
+        "trakt": 308402
+      },
+      "year": 2025,
+      "title": "Rififi",
+      "aired_episodes": 6
+    }
+  },
+  {
+    "plays": 42,
+    "last_watched_at": "2026-01-01T03:08:00.000Z",
+    "last_updated_at": "2026-01-01T03:08:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt4574334",
+        "plex": {
+          "guid": "5d9c07efe9d5a1001f4d5ec1",
+          "slug": "stranger-things"
+        },
+        "slug": "stranger-things",
+        "tmdb": 66732,
+        "tvdb": 305288,
+        "trakt": 104439
+      },
+      "year": 2016,
+      "title": "Stranger Things",
+      "aired_episodes": 42
+    }
+  },
+  {
+    "plays": 9,
+    "last_watched_at": "2025-12-24T02:58:00.000Z",
+    "last_updated_at": "2025-12-24T02:58:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt22202452",
+        "plex": {
+          "guid": "6497f1862313a1f871612318",
+          "slug": "pluribus"
+        },
+        "slug": "pluribus",
+        "tmdb": 225171,
+        "tvdb": 436457,
+        "trakt": 206790
+      },
+      "year": 2025,
+      "title": "Pluribus",
+      "aired_episodes": 9
+    }
+  },
+  {
+    "plays": 5,
+    "last_watched_at": "2025-12-21T21:24:00.000Z",
+    "last_updated_at": "2025-12-21T21:24:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt30645193",
+        "plex": {
+          "guid": "66a5478c0c90a0bd5f11c802",
+          "slug": "the-war-between-the-land-and-the-sea"
+        },
+        "slug": "the-war-between-the-land-and-the-sea",
+        "tmdb": 259886,
+        "tvdb": 444613,
+        "trakt": 249643
+      },
+      "year": 2025,
+      "title": "The War Between the Land and the Sea",
+      "aired_episodes": 5
+    }
+  },
+  {
+    "plays": 24,
+    "last_watched_at": "2025-12-21T14:54:00.000Z",
+    "last_updated_at": "2025-12-21T14:54:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt32612521",
+        "plex": {
+          "guid": "666b617d8e424828556e01cf",
+          "slug": "gachiakuta-1"
+        },
+        "slug": "gachiakuta",
+        "tmdb": 256721,
+        "tvdb": 450537,
+        "trakt": 243992
+      },
+      "year": 2025,
+      "title": "Gachiakuta",
+      "aired_episodes": 24
+    }
+  },
+  {
+    "plays": 8,
+    "last_watched_at": "2025-12-10T23:39:00.000Z",
+    "last_updated_at": "2025-12-10T23:39:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt38597543",
+        "plex": {
+          "guid": "66ce0088bdf019b8ee8f9add",
+          "slug": "the-big-fuck-up"
+        },
+        "slug": "de-big-fuck-up",
+        "tmdb": 262760,
+        "tvdb": 453766,
+        "trakt": 253612
+      },
+      "year": 2025,
+      "title": "De Big Fuck-up",
+      "aired_episodes": 8
+    }
+  },
+  {
+    "plays": 8,
+    "last_watched_at": "2025-12-01T03:36:00.000Z",
+    "last_updated_at": "2025-12-01T03:36:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt31987295",
+        "plex": {
+          "guid": "66e51854f1d012d958aeeb4d",
+          "slug": "the-chair-company"
+        },
+        "slug": "the-chair-company",
+        "tmdb": 271267,
+        "tvdb": 454397,
+        "trakt": 255718
+      },
+      "year": 2025,
+      "title": "The Chair Company",
+      "aired_episodes": 8
+    }
+  },
+  {
+    "plays": 16,
+    "last_watched_at": "2025-10-22T07:47:00.000Z",
+    "last_updated_at": "2025-10-22T07:47:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt13159924",
+        "plex": {
+          "guid": "6294e6012dcf10c05a6f46c9",
+          "slug": "gen-v-1"
+        },
+        "slug": "gen-v",
+        "tmdb": 205715,
+        "tvdb": 417909,
+        "trakt": 196842
+      },
+      "year": 2023,
+      "title": "Gen V",
+      "aired_episodes": 16
+    }
+  },
+  {
+    "plays": 6,
+    "last_watched_at": "2025-10-20T20:50:00.000Z",
+    "last_updated_at": "2025-10-20T20:50:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt38353614",
+        "plex": {
+          "guid": "681a2c722e316a495948148e",
+          "slug": "bad-ideas-1"
+        },
+        "slug": "bad-ideas",
+        "tmdb": 290634,
+        "tvdb": 468193,
+        "trakt": 284694
+      },
+      "year": 2025,
+      "title": "Bad Ideas",
+      "aired_episodes": 6
+    }
+  },
+  {
+    "plays": 22,
+    "last_watched_at": "2025-09-25T09:18:00.000Z",
+    "last_updated_at": "2025-09-25T09:18:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt10795658",
+        "plex": {
+          "guid": "5e16253691c20300412003a8",
+          "slug": "alice-in-borderland-2020"
+        },
+        "slug": "alice-in-borderland-2020",
+        "tmdb": 110316,
+        "tvdb": 376472,
+        "trakt": 157841
+      },
+      "year": 2020,
+      "title": "Alice in Borderland",
+      "aired_episodes": 22
+    }
+  },
+  {
+    "plays": 8,
+    "last_watched_at": "2025-09-24T00:48:00.000Z",
+    "last_updated_at": "2025-09-24T00:48:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt13623632",
+        "plex": {
+          "guid": "66391fb2895fabeb264433d1",
+          "slug": "alien-earth"
+        },
+        "slug": "alien-earth",
+        "tmdb": 157239,
+        "tvdb": 458912,
+        "trakt": 170689
+      },
+      "year": 2025,
+      "title": "Alien: Earth",
+      "aired_episodes": 8
+    }
+  },
+  {
+    "plays": 24,
+    "last_watched_at": "2025-09-18T15:54:00.000Z",
+    "last_updated_at": "2025-09-18T15:54:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt30217403",
+        "plex": {
+          "guid": "656559673cdc9021485a92f2",
+          "slug": "dan-da-dan"
+        },
+        "slug": "dan-da-dan",
+        "tmdb": 240411,
+        "tvdb": 432832,
+        "trakt": 215309
+      },
+      "year": 2024,
+      "title": "Dan Da Dan",
+      "aired_episodes": 24
+    }
+  },
+  {
+    "plays": 48,
+    "last_watched_at": "2025-09-14T00:43:00.000Z",
+    "last_updated_at": "2025-09-14T00:43:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt10484890",
+        "plex": {
+          "guid": "5d9c080d46115600200a6fb9",
+          "slug": "to-be-hero"
+        },
+        "slug": "to-be-hero",
+        "tmdb": 68135,
+        "tvdb": 317682,
+        "trakt": 111667
+      },
+      "year": 2016,
+      "title": "To Be Hero",
+      "aired_episodes": 24
+    }
+  },
+  {
+    "plays": 13,
+    "last_watched_at": "2025-09-13T02:35:00.000Z",
+    "last_updated_at": "2025-09-13T02:35:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt28618556",
+        "plex": {
+          "guid": "64d3cf03d5dac5c57f1b11bf",
+          "slug": "lord-of-the-mysteries"
+        },
+        "slug": "lord-of-mysteries",
+        "tmdb": 232230,
+        "tvdb": 464419,
+        "trakt": 207850
+      },
+      "year": 2025,
+      "title": "Lord of Mysteries",
+      "aired_episodes": 13
+    }
+  },
+  {
+    "plays": 30,
+    "last_watched_at": "2025-09-12T01:52:00.000Z",
+    "last_updated_at": "2025-09-12T01:52:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0804484",
+        "plex": {
+          "guid": "5e16137cd88e76001f426746",
+          "slug": "foundation-2021"
+        },
+        "slug": "foundation-2021",
+        "tmdb": 93740,
+        "tvdb": 366972,
+        "trakt": 150469
+      },
+      "year": 2021,
+      "title": "Foundation",
+      "aired_episodes": 30
+    }
+  },
+  {
+    "plays": 1,
+    "last_watched_at": "2025-08-08T15:06:00.000Z",
+    "last_updated_at": "2025-08-08T15:06:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": null,
+        "plex": {
+          "guid": "68abe514b039d90dcd0747ea",
+          "slug": "dungeons-and-television-1"
+        },
+        "slug": "dungeons-television",
+        "tmdb": 298543,
+        "tvdb": 467064,
+        "trakt": 295141
+      },
+      "year": 2025,
+      "title": "Dungeons & Television",
+      "aired_episodes": 1
+    }
+  },
+  {
+    "plays": 6,
+    "last_watched_at": "2025-07-25T02:54:00.000Z",
+    "last_updated_at": "2025-07-25T02:54:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt36056620",
+        "plex": {
+          "guid": "64d6d892c0a5d4f69d8c14c6",
+          "slug": "s-line"
+        },
+        "slug": "s-line",
+        "tmdb": 232402,
+        "tvdb": 462241,
+        "trakt": 253686
+      },
+      "year": 2025,
+      "title": "S Line",
+      "aired_episodes": 6
+    }
+  },
+  {
+    "plays": 22,
+    "last_watched_at": "2025-06-27T09:07:00.000Z",
+    "last_updated_at": "2025-06-27T09:07:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt10919420",
+        "plex": {
+          "guid": "5e1612d6c2a81f001ed363b3",
+          "slug": "squid-game"
+        },
+        "slug": "squid-game",
+        "tmdb": 93405,
+        "tvdb": 383275,
+        "trakt": 162712
+      },
+      "year": 2021,
+      "title": "Squid Game",
+      "aired_episodes": 22
+    }
+  },
+  {
+    "plays": 16,
+    "last_watched_at": "2025-05-26T01:50:00.000Z",
+    "last_updated_at": "2025-05-26T01:50:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt3581920",
+        "plex": {
+          "guid": "5e69c6f6874db7003e2dd59b",
+          "slug": "the-last-of-us"
+        },
+        "slug": "the-last-of-us",
+        "tmdb": 100088,
+        "tvdb": 392256,
+        "trakt": 158947
+      },
+      "year": 2023,
+      "title": "The Last of Us",
+      "aired_episodes": 16
+    }
+  },
+  {
+    "plays": 12,
+    "last_watched_at": "2025-05-23T02:19:00.000Z",
+    "last_updated_at": "2025-05-23T02:19:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt28197251",
+        "plex": {
+          "guid": "675986a2b0eb4863ab04cac7",
+          "slug": "super-cube"
+        },
+        "slug": "super-cube",
+        "tmdb": 279182,
+        "tvdb": 461311,
+        "trakt": 269490
+      },
+      "year": 2025,
+      "title": "Super Cube",
+      "aired_episodes": 12
+    }
+  },
+  {
+    "plays": 24,
+    "last_watched_at": "2025-05-14T01:51:00.000Z",
+    "last_updated_at": "2025-05-14T01:51:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt9253284",
+        "plex": {
+          "guid": "5d9c09123c3f87001f35b9ca",
+          "slug": "star-wars-andor"
+        },
+        "slug": "star-wars-andor",
+        "tmdb": 83867,
+        "tvdb": 393189,
+        "trakt": 170649
+      },
+      "year": 2022,
+      "title": "Star Wars: Andor",
+      "aired_episodes": 24
+    }
+  },
+  {
+    "plays": 6,
+    "last_watched_at": "2025-04-30T07:08:00.000Z",
+    "last_updated_at": "2025-04-30T07:08:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt27740241",
+        "plex": {
+          "guid": "627ce8cc0c5b1e796d3311f1",
+          "slug": "the-eternaut"
+        },
+        "slug": "the-eternaut",
+        "tmdb": 226362,
+        "tvdb": 420039,
+        "trakt": 205347
+      },
+      "year": 2025,
+      "title": "The Eternaut",
+      "aired_episodes": 6
+    }
+  },
+  {
+    "plays": 18,
+    "last_watched_at": "2025-04-10T07:31:00.000Z",
+    "last_updated_at": "2025-04-10T07:31:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt20672482",
+        "plex": {
+          "guid": "62a35be6e1a00e5d36587160",
+          "slug": "moonrise"
+        },
+        "slug": "moonrise",
+        "tmdb": 203740,
+        "tvdb": 421103,
+        "trakt": 196094
+      },
+      "year": 2025,
+      "title": "Moonrise",
+      "aired_episodes": 18
+    }
+  },
+  {
+    "plays": 8,
+    "last_watched_at": "2025-04-03T07:33:00.000Z",
+    "last_updated_at": "2025-04-03T07:33:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt15716776",
+        "plex": {
+          "guid": "651520cd66b711c74d983fc8",
+          "slug": "devil-may-cry-2025"
+        },
+        "slug": "devil-may-cry-2025",
+        "tmdb": 235930,
+        "tvdb": 440193,
+        "trakt": 210223
+      },
+      "year": 2025,
+      "title": "Devil May Cry",
+      "aired_episodes": 16
+    }
+  },
+  {
+    "plays": 50,
+    "last_watched_at": "2025-03-30T08:24:00.000Z",
+    "last_updated_at": "2025-03-30T08:24:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt28776190",
+        "plex": {
+          "guid": "62bdf2e671a2d41681145662",
+          "slug": "shangri-la-frontier"
+        },
+        "slug": "shangri-la-frontier",
+        "tmdb": 205050,
+        "tvdb": 421855,
+        "trakt": 196794
+      },
+      "year": 2023,
+      "title": "Shangri-La Frontier",
+      "aired_episodes": 50
+    }
+  },
+  {
+    "plays": 25,
+    "last_watched_at": "2025-03-29T15:24:00.000Z",
+    "last_updated_at": "2025-03-29T15:24:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt21209876",
+        "plex": {
+          "guid": "60c8f1eb65616d002c4c7951",
+          "slug": "solo-leveling-1"
+        },
+        "slug": "solo-leveling",
+        "tmdb": 127532,
+        "tvdb": 389597,
+        "trakt": 193023
+      },
+      "year": 2024,
+      "title": "Solo Leveling",
+      "aired_episodes": 25
+    }
+  },
+  {
+    "plays": 19,
+    "last_watched_at": "2025-03-21T02:16:00.000Z",
+    "last_updated_at": "2025-03-21T02:16:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt11280740",
+        "plex": {
+          "guid": "5e1622d34f2292003e91314a",
+          "slug": "severance"
+        },
+        "slug": "severance",
+        "tmdb": 95396,
+        "tvdb": 371980,
+        "trakt": 154997
+      },
+      "year": 2022,
+      "title": "Severance",
+      "aired_episodes": 19
+    }
+  },
+  {
+    "plays": 39,
+    "last_watched_at": "2024-12-29T14:24:00.000Z",
+    "last_updated_at": "2024-12-29T14:24:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt12057106",
+        "plex": {
+          "guid": "5e269a8b619e33003efe0578",
+          "slug": "tower-of-god"
+        },
+        "slug": "tower-of-god",
+        "tmdb": 97860,
+        "tvdb": 376729,
+        "trakt": 158032
+      },
+      "year": 2020,
+      "title": "Tower of God",
+      "aired_episodes": 39
+    }
+  },
+  {
+    "plays": 3,
+    "last_watched_at": "2024-12-02T03:02:00.000Z",
+    "last_updated_at": "2024-12-02T03:02:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt10466872",
+        "plex": {
+          "guid": "5e161279168f3f001e447a5c",
+          "slug": "dune-prophecy"
+        },
+        "slug": "dune-prophecy",
+        "tmdb": 90228,
+        "tvdb": 367118,
+        "trakt": 152957
+      },
+      "year": 2024,
+      "title": "Dune: Prophecy",
+      "aired_episodes": 6
+    }
+  },
+  {
+    "plays": 4,
+    "last_watched_at": "2024-10-20T06:04:00.000Z",
+    "last_updated_at": "2024-10-20T06:04:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt10905902",
+        "plex": {
+          "guid": "5e1612d42142140020cca817",
+          "slug": "uzumaki"
+        },
+        "slug": "uzumaki",
+        "tmdb": 93241,
+        "tvdb": 369026,
+        "trakt": 152216
+      },
+      "year": 2024,
+      "title": "Uzumaki",
+      "aired_episodes": 4
+    }
+  },
+  {
+    "plays": 26,
+    "last_watched_at": "2024-08-22T13:25:00.000Z",
+    "last_updated_at": "2024-08-22T13:25:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt15591076",
+        "plex": {
+          "guid": "6161a6cbdc43243112ad04fe",
+          "slug": "that-90s-show"
+        },
+        "slug": "that-90s-show",
+        "tmdb": 135959,
+        "tvdb": 411173,
+        "trakt": 189509
+      },
+      "year": 2023,
+      "title": "That '90s Show",
+      "aired_episodes": 26
+    }
+  },
+  {
+    "plays": 10,
+    "last_watched_at": "2024-08-21T02:33:00.000Z",
+    "last_updated_at": "2024-08-21T02:33:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1928307",
+        "plex": {
+          "guid": "5ff8bf27ecc247002c8b7c4c",
+          "slug": "time-bandits"
+        },
+        "slug": "time-bandits",
+        "tmdb": 114924,
+        "tvdb": 425453,
+        "trakt": 155535
+      },
+      "year": 2024,
+      "title": "Time Bandits",
+      "aired_episodes": 10
+    }
+  },
+  {
+    "plays": 18,
+    "last_watched_at": "2024-08-05T02:10:00.000Z",
+    "last_updated_at": "2024-08-05T02:10:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt11198330",
+        "plex": {
+          "guid": "5e160ed3e68804001e87a7b5",
+          "slug": "house-of-the-dragon"
+        },
+        "slug": "house-of-the-dragon",
+        "tmdb": 94997,
+        "tvdb": 371572,
+        "trakt": 154574
+      },
+      "year": 2022,
+      "title": "House of the Dragon",
+      "aired_episodes": 26
+    }
+  },
+  {
+    "plays": 63,
+    "last_watched_at": "2024-06-30T14:56:00.000Z",
+    "last_updated_at": "2024-06-30T14:56:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt9335498",
+        "plex": {
+          "guid": "5d9c090246115600200ae731",
+          "slug": "demon-slayer-kimetsu-no-yaiba"
+        },
+        "slug": "demon-slayer-kimetsu-no-yaiba",
+        "tmdb": 85937,
+        "tvdb": 348545,
+        "trakt": 131598
+      },
+      "year": 2019,
+      "title": "Demon Slayer: Kimetsu no Yaiba",
+      "aired_episodes": 63
+    }
+  },
+  {
+    "plays": 65,
+    "last_watched_at": "2024-05-30T08:00:00.000Z",
+    "last_updated_at": "2024-05-30T08:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt5171438",
+        "plex": {
+          "guid": "5d9c08d1cb3ffa001f1b79d0",
+          "slug": "star-trek-discovery"
+        },
+        "slug": "star-trek-discovery",
+        "tmdb": 67198,
+        "tvdb": 328711,
+        "trakt": 110419
+      },
+      "year": 2017,
+      "title": "Star Trek: Discovery",
+      "aired_episodes": 65
+    }
+  },
+  {
+    "plays": 6,
+    "last_watched_at": "2024-04-26T07:34:00.000Z",
+    "last_updated_at": "2024-04-26T07:34:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt18291136",
+        "plex": {
+          "guid": "621656b48095d95a8fbb4e91",
+          "slug": "knuckles"
+        },
+        "slug": "knuckles",
+        "tmdb": 158300,
+        "tvdb": 417393,
+        "trakt": 193772
+      },
+      "year": 2024,
+      "title": "Knuckles",
+      "aired_episodes": 6
+    }
+  },
+  {
+    "plays": 10,
+    "last_watched_at": "2024-04-23T05:02:00.000Z",
+    "last_updated_at": "2024-04-23T05:02:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2788316",
+        "plex": {
+          "guid": "60ad2998c037da002dbd41c1",
+          "slug": "shogun-1"
+        },
+        "slug": "shogun-2024",
+        "tmdb": 126308,
+        "tvdb": 392573,
+        "trakt": 170054
+      },
+      "year": 2024,
+      "title": "Shōgun",
+      "aired_episodes": 10
+    }
+  },
+  {
+    "plays": 8,
+    "last_watched_at": "2024-03-21T08:04:00.000Z",
+    "last_updated_at": "2024-03-21T08:04:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt13016388",
+        "plex": {
+          "guid": "5f57bdaf782ab300435487d0",
+          "slug": "3-body-problem"
+        },
+        "slug": "3-body-problem",
+        "tmdb": 108545,
+        "tvdb": 411959,
+        "trakt": 169972
+      },
+      "year": 2024,
+      "title": "3 Body Problem",
+      "aired_episodes": 8
+    }
+  },
+  {
+    "plays": 8,
+    "last_watched_at": "2023-12-29T09:01:00.000Z",
+    "last_updated_at": "2023-12-29T09:01:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt16288804",
+        "plex": {
+          "guid": "61a89b341e3382928da22b4d",
+          "slug": "berlin-2023"
+        },
+        "slug": "berlin-2023",
+        "tmdb": 146176,
+        "tvdb": 413033,
+        "trakt": 191569
+      },
+      "year": 2023,
+      "title": "Berlin",
+      "aired_episodes": 8
+    }
+  },
+  {
+    "plays": 12,
+    "last_watched_at": "2023-11-10T02:59:00.000Z",
+    "last_updated_at": "2023-11-10T02:59:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt9140554",
+        "plex": {
+          "guid": "5d9c090effd9ef001e99ed55",
+          "slug": "loki"
+        },
+        "slug": "loki",
+        "tmdb": 84958,
+        "tvdb": 362472,
+        "trakt": 146535
+      },
+      "year": 2021,
+      "title": "Loki",
+      "aired_episodes": 12
+    }
+  },
+  {
+    "plays": 88,
+    "last_watched_at": "2023-11-04T16:55:00.000Z",
+    "last_updated_at": "2023-11-04T16:55:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2560140",
+        "plex": {
+          "guid": "5d9c086c3c3f87001f34f63c",
+          "slug": "attack-on-titan"
+        },
+        "slug": "attack-on-titan",
+        "tmdb": 1429,
+        "tvdb": 267440,
+        "trakt": 1420
+      },
+      "year": 2013,
+      "title": "Attack on Titan",
+      "aired_episodes": 87
+    }
+  },
+  {
+    "plays": 8,
+    "last_watched_at": "2023-10-26T08:11:00.000Z",
+    "last_updated_at": "2023-10-26T08:11:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt26737616",
+        "plex": {
+          "guid": "5e1618ea03a303003f824478",
+          "slug": "pluto"
+        },
+        "slug": "pluto",
+        "tmdb": 91997,
+        "tvdb": 431093,
+        "trakt": 202543
+      },
+      "year": 2023,
+      "title": "PLUTO",
+      "aired_episodes": 8
+    }
+  },
+  {
+    "plays": 22,
+    "last_watched_at": "2023-10-26T00:43:00.000Z",
+    "last_updated_at": "2023-10-26T00:43:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt17043230",
+        "plex": {
+          "guid": "6283c8d9c84de3abae294b9a",
+          "slug": "quantum-leap-2022"
+        },
+        "slug": "quantum-leap-2022",
+        "tmdb": 202102,
+        "tvdb": 419936,
+        "trakt": 195530
+      },
+      "year": 2022,
+      "title": "Quantum Leap",
+      "aired_episodes": 31
+    }
+  },
+  {
+    "plays": 3,
+    "last_watched_at": "2023-10-06T05:30:00.000Z",
+    "last_updated_at": "2023-10-06T05:30:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt6486762",
+        "plex": {
+          "guid": "5d9c08d9ba6eb9001fbab718",
+          "slug": "the-continental-2023"
+        },
+        "slug": "the-continental-from-the-world-of-john-wick",
+        "tmdb": 72710,
+        "tvdb": 414734,
+        "trakt": 152252
+      },
+      "year": 2023,
+      "title": "The Continental: From the World of John Wick",
+      "aired_episodes": 3
+    }
+  },
+  {
+    "plays": 20,
+    "last_watched_at": "2023-09-20T07:46:00.000Z",
+    "last_updated_at": "2023-09-20T07:46:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt24640580",
+        "plex": {
+          "guid": "61cb18310ed50814a3cdc97d",
+          "slug": "moving-2023"
+        },
+        "slug": "moving-2023",
+        "tmdb": 126485,
+        "tvdb": 411944,
+        "trakt": 193894
+      },
+      "year": 2023,
+      "title": "Moving",
+      "aired_episodes": 20
+    }
+  },
+  {
+    "plays": 18,
+    "last_watched_at": "2023-08-17T10:37:00.000Z",
+    "last_updated_at": "2023-08-17T10:37:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt14129378",
+        "plex": {
+          "guid": "61fcfdc95dea469c2b3e9ce9",
+          "slug": "killing-it-2022"
+        },
+        "slug": "killing-it-2022",
+        "tmdb": 156878,
+        "tvdb": 415696,
+        "trakt": 193158
+      },
+      "year": 2022,
+      "title": "Killing It",
+      "aired_episodes": 18
+    }
+  },
+  {
+    "plays": 13,
+    "last_watched_at": "2023-06-24T13:24:00.000Z",
+    "last_updated_at": "2023-06-24T13:24:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt22817632",
+        "plex": {
+          "guid": "630a1270571e44d463bae92f",
+          "slug": "tengoku-daimakyo-1"
+        },
+        "slug": "tengoku-daimakyo",
+        "tmdb": 208891,
+        "tvdb": 426165,
+        "trakt": 199064
+      },
+      "year": 2023,
+      "title": "Tengoku Daimakyo",
+      "aired_episodes": 13
+    }
+  },
+  {
+    "plays": 62,
+    "last_watched_at": "2023-06-02T08:02:00.000Z",
+    "last_updated_at": "2023-06-02T08:02:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt8421350",
+        "plex": {
+          "guid": "5d9c0900ffd9ef001e99dd20",
+          "slug": "manifest"
+        },
+        "slug": "manifest",
+        "tmdb": 79696,
+        "tvdb": 349271,
+        "trakt": 133259
+      },
+      "year": 2018,
+      "title": "Manifest",
+      "aired_episodes": 62
+    }
+  },
+  {
+    "plays": 30,
+    "last_watched_at": "2023-04-20T07:46:00.000Z",
+    "last_updated_at": "2023-04-20T07:46:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt8806524",
+        "plex": {
+          "guid": "5d9c09230aaccd001f8f4554",
+          "slug": "star-trek-picard"
+        },
+        "slug": "star-trek-picard",
+        "tmdb": 85949,
+        "tvdb": 364093,
+        "trakt": 147922
+      },
+      "year": 2020,
+      "title": "Star Trek: Picard",
+      "aired_episodes": 30
+    }
+  },
+  {
+    "plays": 24,
+    "last_watched_at": "2023-04-19T07:42:00.000Z",
+    "last_updated_at": "2023-04-19T07:42:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt8111088",
+        "plex": {
+          "guid": "5e1621e7b0b6c1003fd4b475",
+          "slug": "the-mandalorian"
+        },
+        "slug": "the-mandalorian",
+        "tmdb": 82856,
+        "tvdb": 361753,
+        "trakt": 137178
+      },
+      "year": 2019,
+      "title": "The Mandalorian",
+      "aired_episodes": 24
+    }
+  },
+  {
+    "plays": 24,
+    "last_watched_at": "2023-04-03T20:45:00.000Z",
+    "last_updated_at": "2023-04-03T20:45:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt10478048",
+        "plex": {
+          "guid": "5e16128ce0d3ae001ed10608",
+          "slug": "the-other-me"
+        },
+        "slug": "the-other-me",
+        "tmdb": 90621,
+        "tvdb": 365556,
+        "trakt": 149219
+      },
+      "year": 2019,
+      "title": "The Other Me",
+      "aired_episodes": 24
+    }
+  },
+  {
+    "plays": 8,
+    "last_watched_at": "2023-02-24T03:36:00.000Z",
+    "last_updated_at": "2023-02-24T03:36:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt16152716",
+        "plex": {
+          "guid": "6197a19e26d37b3e1c5c1947",
+          "slug": "the-consultant-2023"
+        },
+        "slug": "the-consultant-2023",
+        "tmdb": 139099,
+        "tvdb": 412634,
+        "trakt": 191307
+      },
+      "year": 2023,
+      "title": "The Consultant",
+      "aired_episodes": 8
+    }
+  },
+  {
+    "plays": 18,
+    "last_watched_at": "2023-01-13T04:07:00.000Z",
+    "last_updated_at": "2023-01-13T04:07:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt7456722",
+        "plex": {
+          "guid": "5d9c08ffe98e47001eb197d7",
+          "slug": "hunters-2020"
+        },
+        "slug": "hunters",
+        "tmdb": 79622,
+        "tvdb": 372081,
+        "trakt": 155090
+      },
+      "year": 2020,
+      "title": "Hunters",
+      "aired_episodes": 18
+    }
+  },
+  {
+    "plays": 23,
+    "last_watched_at": "2023-01-01T20:57:00.000Z",
+    "last_updated_at": "2023-01-01T20:57:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt5607976",
+        "plex": {
+          "guid": "5d9c080fec357c001f9a97e6",
+          "slug": "his-dark-materials"
+        },
+        "slug": "his-dark-materials",
+        "tmdb": 68507,
+        "tvdb": 360295,
+        "trakt": 144668
+      },
+      "year": 2019,
+      "title": "His Dark Materials",
+      "aired_episodes": 23
+    }
+  },
+  {
+    "plays": 9,
+    "last_watched_at": "2023-01-01T08:56:00.000Z",
+    "last_updated_at": "2023-01-01T08:56:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt15438246",
+        "plex": {
+          "guid": "61448a4c214b295d3149ea17",
+          "slug": "kaleidoscope-2023"
+        },
+        "slug": "kaleidoscope",
+        "tmdb": 156902,
+        "tvdb": 410092,
+        "trakt": 188060
+      },
+      "year": 2023,
+      "title": "Kaleidoscope",
+      "aired_episodes": 9
+    }
+  },
+  {
+    "plays": 8,
+    "last_watched_at": "2022-12-02T05:58:00.000Z",
+    "last_updated_at": "2022-12-02T05:58:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt8291284",
+        "plex": {
+          "guid": "5e1622d318d0c4003f61d896",
+          "slug": "the-peripheral"
+        },
+        "slug": "the-peripheral",
+        "tmdb": 95403,
+        "tvdb": 349187,
+        "trakt": 156110
+      },
+      "year": 2022,
+      "title": "The Peripheral",
+      "aired_episodes": 8
+    }
+  },
+  {
+    "plays": 17,
+    "last_watched_at": "2022-11-29T03:30:00.000Z",
+    "last_updated_at": "2022-11-29T03:30:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt10234362",
+        "plex": {
+          "guid": "5d9c0925cb3ffa001f1b9708",
+          "slug": "avenue-5"
+        },
+        "slug": "avenue-5",
+        "tmdb": 90811,
+        "tvdb": 364106,
+        "trakt": 147932
+      },
+      "year": 2020,
+      "title": "Avenue 5",
+      "aired_episodes": 17
+    }
+  },
+  {
+    "plays": 6,
+    "last_watched_at": "2022-11-24T23:42:00.000Z",
+    "last_updated_at": "2022-11-24T23:42:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt14599306",
+        "plex": {
+          "guid": "60980ca54efc98002c673f35",
+          "slug": "garcia"
+        },
+        "slug": "garcia",
+        "tmdb": 125118,
+        "tvdb": 407803,
+        "trakt": 198117
+      },
+      "year": 2022,
+      "title": "García!",
+      "aired_episodes": 6
+    }
+  },
+  {
+    "plays": 18,
+    "last_watched_at": "2022-11-18T08:29:00.000Z",
+    "last_updated_at": "2022-11-18T08:29:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt10231312",
+        "plex": {
+          "guid": "5e20425c2800d2003d2abb30",
+          "slug": "inside-job-1"
+        },
+        "slug": "inside-job-2021",
+        "tmdb": 97727,
+        "tvdb": 365098,
+        "trakt": 176582
+      },
+      "year": 2021,
+      "title": "Inside Job",
+      "aired_episodes": 18
+    }
+  },
+  {
+    "plays": 18,
+    "last_watched_at": "2022-11-10T08:52:00.000Z",
+    "last_updated_at": "2022-11-10T08:52:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt9059350",
+        "plex": {
+          "guid": "5d9c0926ba2e21001f1951c5",
+          "slug": "warrior-nun"
+        },
+        "slug": "warrior-nun",
+        "tmdb": 87689,
+        "tvdb": 382544,
+        "trakt": 163383
+      },
+      "year": 2020,
+      "title": "Warrior Nun",
+      "aired_episodes": 18
+    }
+  },
+  {
+    "plays": 25,
+    "last_watched_at": "2022-09-28T14:17:00.000Z",
+    "last_updated_at": "2022-09-28T14:17:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt7222086",
+        "plex": {
+          "guid": "5d9c08ceba6eb9001fbaab18",
+          "slug": "made-in-abyss"
+        },
+        "slug": "made-in-abyss",
+        "tmdb": 72636,
+        "tvdb": 326109,
+        "trakt": 117856
+      },
+      "year": 2017,
+      "title": "Made in Abyss",
+      "aired_episodes": 25
+    }
+  },
+  {
+    "plays": 31,
+    "last_watched_at": "2022-09-26T19:47:00.000Z",
+    "last_updated_at": "2022-09-26T19:47:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt9686194",
+        "plex": {
+          "guid": "5d9c091acb3ffa001f1b9423",
+          "slug": "war-of-the-worlds-2019"
+        },
+        "slug": "war-of-the-worlds-2019",
+        "tmdb": 86374,
+        "tvdb": 370139,
+        "trakt": 153304
+      },
+      "year": 2019,
+      "title": "War of the Worlds",
+      "aired_episodes": 24
+    }
+  },
+  {
+    "plays": 36,
+    "last_watched_at": "2022-08-15T01:59:00.000Z",
+    "last_updated_at": "2022-08-15T01:59:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0475784",
+        "plex": {
+          "guid": "5d9c0803705e7a001e6cfb54",
+          "slug": "westworld"
+        },
+        "slug": "westworld",
+        "tmdb": 63247,
+        "tvdb": 296762,
+        "trakt": 99718
+      },
+      "year": 2016,
+      "title": "Westworld",
+      "aired_episodes": 36
+    }
+  },
+  {
+    "plays": 36,
+    "last_watched_at": "2022-08-04T05:21:00.000Z",
+    "last_updated_at": "2022-08-04T05:21:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt5691552",
+        "plex": {
+          "guid": "5d9c08d1e9d5a1001f4dcd50",
+          "slug": "the-orville"
+        },
+        "slug": "the-orville",
+        "tmdb": 71738,
+        "tvdb": 328487,
+        "trakt": 119017
+      },
+      "year": 2017,
+      "title": "The Orville",
+      "aired_episodes": 36
+    }
+  },
+  {
+    "plays": 1,
+    "last_watched_at": "2022-03-24T07:59:00.000Z",
+    "last_updated_at": "2022-03-24T07:59:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2934286",
+        "plex": {
+          "guid": "606ee676cc0fca002d430dcc",
+          "slug": "halo"
+        },
+        "slug": "halo",
+        "tmdb": 52814,
+        "tvdb": 366524,
+        "trakt": 150109
+      },
+      "year": 2022,
+      "title": "Halo",
+      "aired_episodes": 17
+    }
+  },
+  {
+    "plays": 159,
+    "last_watched_at": "2022-03-24T00:44:00.000Z",
+    "last_updated_at": "2022-03-24T00:44:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt3107288",
+        "plex": {
+          "guid": "5d9c083b2df347001e3ae249",
+          "slug": "the-flash-2014"
+        },
+        "slug": "the-flash-2014",
+        "tmdb": 60735,
+        "tvdb": 279121,
+        "trakt": 60300
+      },
+      "year": 2014,
+      "title": "The Flash",
+      "aired_episodes": 184
+    }
+  },
+  {
+    "plays": 18,
+    "last_watched_at": "2022-03-17T07:50:00.000Z",
+    "last_updated_at": "2022-03-17T07:50:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt9170108",
+        "plex": {
+          "guid": "5d9c091b2df347001e3bcf74",
+          "slug": "raised-by-wolves-2020"
+        },
+        "slug": "raised-by-wolves-2020",
+        "tmdb": 85723,
+        "tvdb": 368643,
+        "trakt": 152958
+      },
+      "year": 2020,
+      "title": "Raised by Wolves",
+      "aired_episodes": 18
+    }
+  },
+  {
+    "plays": 24,
+    "last_watched_at": "2022-03-14T20:31:00.000Z",
+    "last_updated_at": "2022-03-14T20:31:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt10768876",
+        "plex": {
+          "guid": "5f57bda8da602b00405afdf5",
+          "slug": "ufos"
+        },
+        "slug": "ufos",
+        "tmdb": 108353,
+        "tvdb": 387540,
+        "trakt": 170936
+      },
+      "year": 2021,
+      "title": "UFOs",
+      "aired_episodes": 24
+    }
+  },
+  {
+    "plays": 11,
+    "last_watched_at": "2022-02-18T08:00:00.000Z",
+    "last_updated_at": "2022-02-18T08:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt9612516",
+        "plex": {
+          "guid": "5e160e07697c5a001e6dd32c",
+          "slug": "space-force"
+        },
+        "slug": "space-force",
+        "tmdb": 85922,
+        "tvdb": 368667,
+        "trakt": 152908
+      },
+      "year": 2020,
+      "title": "Space Force",
+      "aired_episodes": 17
+    }
+  },
+  {
+    "plays": 62,
+    "last_watched_at": "2022-01-14T00:00:00.000Z",
+    "last_updated_at": "2022-01-14T00:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt3230854",
+        "plex": {
+          "guid": "5d9c080602391c001f57f2ce",
+          "slug": "the-expanse"
+        },
+        "slug": "the-expanse",
+        "tmdb": 63639,
+        "tvdb": 280619,
+        "trakt": 77199
+      },
+      "year": 2015,
+      "title": "The Expanse",
+      "aired_episodes": 62
+    }
+  },
+  {
+    "plays": 41,
+    "last_watched_at": "2021-12-03T02:00:00.000Z",
+    "last_updated_at": "2021-12-03T02:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt6468322",
+        "plex": {
+          "guid": "5d9c08cd3c3f87001f356e52",
+          "slug": "money-heist"
+        },
+        "slug": "money-heist",
+        "tmdb": 71446,
+        "tvdb": 327417,
+        "trakt": 118572
+      },
+      "year": 2017,
+      "title": "Money Heist",
+      "aired_episodes": 41
+    }
+  },
+  {
+    "plays": 9,
+    "last_watched_at": "2021-11-20T08:40:00.000Z",
+    "last_updated_at": "2021-11-20T08:40:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt11126994",
+        "plex": {
+          "guid": "5e1612eae68804001e87c4a3",
+          "slug": "arcane"
+        },
+        "slug": "arcane",
+        "tmdb": 94605,
+        "tvdb": 371028,
+        "trakt": 154164
+      },
+      "year": 2021,
+      "title": "Arcane",
+      "aired_episodes": 18
+    }
+  },
+  {
+    "plays": 10,
+    "last_watched_at": "2021-11-19T08:00:00.000Z",
+    "last_updated_at": "2021-11-19T08:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1267295",
+        "plex": {
+          "guid": "606ee678c428a5002db71770",
+          "slug": "cowboy-bebop-2021"
+        },
+        "slug": "cowboy-bebop-2021",
+        "tmdb": 84469,
+        "tvdb": 367234,
+        "trakt": 187928
+      },
+      "year": 2021,
+      "title": "Cowboy Bebop",
+      "aired_episodes": 10
+    }
+  },
+  {
+    "plays": 10,
+    "last_watched_at": "2021-11-18T05:00:00.000Z",
+    "last_updated_at": "2021-11-18T05:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt10478054",
+        "plex": {
+          "guid": "5ea8a1e167e26d00421b7a8e",
+          "slug": "dan-browns-the-lost-symbol"
+        },
+        "slug": "dan-brown-s-the-lost-symbol",
+        "tmdb": 120452,
+        "tvdb": 365190,
+        "trakt": 148828
+      },
+      "year": 2021,
+      "title": "Dan Brown's The Lost Symbol",
+      "aired_episodes": 10
+    }
+  },
+  {
+    "plays": 152,
+    "last_watched_at": "2021-09-17T00:00:00.000Z",
+    "last_updated_at": "2021-09-17T00:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2467372",
+        "plex": {
+          "guid": "5d9c086e08fddd001f29a991",
+          "slug": "brooklyn-nine-nine"
+        },
+        "slug": "brooklyn-nine-nine",
+        "tmdb": 48891,
+        "tvdb": 269586,
+        "trakt": 48587
+      },
+      "year": 2013,
+      "title": "Brooklyn Nine-Nine",
+      "aired_episodes": 152
+    }
+  },
+  {
+    "plays": 93,
+    "last_watched_at": "2021-09-10T07:00:00.000Z",
+    "last_updated_at": "2021-09-10T07:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt4052886",
+        "plex": {
+          "guid": "5d9c07f50aaccd001f8ebd95",
+          "slug": "lucifer"
+        },
+        "slug": "lucifer",
+        "tmdb": 63174,
+        "tvdb": 295685,
+        "trakt": 98990
+      },
+      "year": 2016,
+      "title": "Lucifer",
+      "aired_episodes": 93
+    }
+  },
+  {
+    "plays": 12,
+    "last_watched_at": "2021-07-09T07:00:00.000Z",
+    "last_updated_at": "2021-07-09T07:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt9849210",
+        "plex": {
+          "guid": "5e69c6f526de98003eb98922",
+          "slug": "biohackers"
+        },
+        "slug": "biohackers",
+        "tmdb": 100074,
+        "tvdb": 381016,
+        "trakt": 164778
+      },
+      "year": 2020,
+      "title": "Biohackers",
+      "aired_episodes": 12
+    }
+  },
+  {
+    "plays": 16,
+    "last_watched_at": "2021-04-08T13:16:00.000Z",
+    "last_updated_at": "2021-04-08T13:16:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt13715448",
+        "plex": {
+          "guid": "5fbe82af084b72002e3e8894",
+          "slug": "sisyphus-the-myth"
+        },
+        "slug": "sisyphus-2021",
+        "tmdb": 113622,
+        "tvdb": 393962,
+        "trakt": 171288
+      },
+      "year": 2021,
+      "title": "Sisyphus",
+      "aired_episodes": 16
+    }
+  },
+  {
+    "plays": 26,
+    "last_watched_at": "2021-03-22T01:00:00.000Z",
+    "last_updated_at": "2021-03-22T01:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1898069",
+        "plex": {
+          "guid": "5d9c086affd9ef001e994068",
+          "slug": "american-gods"
+        },
+        "slug": "american-gods",
+        "tmdb": 46639,
+        "tvdb": 253573,
+        "trakt": 46366
+      },
+      "year": 2017,
+      "title": "American Gods",
+      "aired_episodes": 26
+    }
+  },
+  {
+    "plays": 12,
+    "last_watched_at": "2020-12-24T12:54:00.000Z",
+    "last_updated_at": "2020-12-24T12:54:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt12331342",
+        "plex": {
+          "guid": "5e7362f6fc1a8d0040111072",
+          "slug": "akudama-drive"
+        },
+        "slug": "akudama-drive",
+        "tmdb": 100436,
+        "tvdb": 378879,
+        "trakt": 159568
+      },
+      "year": 2020,
+      "title": "Akudama Drive",
+      "aired_episodes": 12
+    }
+  },
+  {
+    "plays": 327,
+    "last_watched_at": "2020-11-20T01:00:00.000Z",
+    "last_updated_at": "2020-11-20T01:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0460681",
+        "plex": {
+          "guid": "5d9c086de9d5a1001f4d9d3f",
+          "slug": "supernatural"
+        },
+        "slug": "supernatural",
+        "tmdb": 1622,
+        "tvdb": 78901,
+        "trakt": 1611
+      },
+      "year": 2005,
+      "title": "Supernatural",
+      "aired_episodes": 327
+    }
+  },
+  {
+    "plays": 26,
+    "last_watched_at": "2020-09-25T00:51:00.000Z",
+    "last_updated_at": "2020-09-25T00:51:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt4445154",
+        "plex": {
+          "guid": "5d9c0868170e24001f2aa34e",
+          "slug": "deutschland"
+        },
+        "slug": "deutschland",
+        "tmdb": 62681,
+        "tvdb": 294801,
+        "trakt": 98463
+      },
+      "year": 2015,
+      "title": "Deutschland",
+      "aired_episodes": 26
+    }
+  },
+  {
+    "plays": 136,
+    "last_watched_at": "2020-08-13T02:00:00.000Z",
+    "last_updated_at": "2020-08-13T02:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2364582",
+        "plex": {
+          "guid": "5d9c086c46115600200aa2f6",
+          "slug": "marvels-agents-of-s-h-i-e-l-d"
+        },
+        "slug": "marvel-s-agents-of-s-h-i-e-l-d",
+        "tmdb": 1403,
+        "tvdb": 263365,
+        "trakt": 1394
+      },
+      "year": 2013,
+      "title": "Marvel's Agents of S.H.I.E.L.D.",
+      "aired_episodes": 136
+    }
+  },
+  {
+    "plays": 9,
+    "last_watched_at": "2020-07-15T04:57:00.000Z",
+    "last_updated_at": "2020-07-15T04:57:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt9814116",
+        "plex": {
+          "guid": "5e160e7502a33e001e78401c",
+          "slug": "brave-new-world-2020"
+        },
+        "slug": "brave-new-world-2020",
+        "tmdb": 93289,
+        "tvdb": 359606,
+        "trakt": 144155
+      },
+      "year": 2020,
+      "title": "Brave New World",
+      "aired_episodes": 9
+    }
+  },
+  {
+    "plays": 26,
+    "last_watched_at": "2020-06-27T08:13:00.000Z",
+    "last_updated_at": "2020-06-27T08:13:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt5753856",
+        "plex": {
+          "guid": "5d9c08ccba2e21001f192e95",
+          "slug": "dark"
+        },
+        "slug": "dark",
+        "tmdb": 70523,
+        "tvdb": 334824,
+        "trakt": 123775
+      },
+      "year": 2017,
+      "title": "Dark",
+      "aired_episodes": 26
+    }
+  },
+  {
+    "plays": 12,
+    "last_watched_at": "2020-06-24T16:23:00.000Z",
+    "last_updated_at": "2020-06-24T16:23:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt12013558",
+        "plex": {
+          "guid": "5e160e6e04b9ad001e9a429e",
+          "slug": "bna"
+        },
+        "slug": "bna-brand-new-animal",
+        "tmdb": 92592,
+        "tvdb": 366460,
+        "trakt": 156177
+      },
+      "year": 2020,
+      "title": "BNA: Brand New Animal",
+      "aired_episodes": 12
+    }
+  },
+  {
+    "plays": 42,
+    "last_watched_at": "2020-06-23T21:05:00.000Z",
+    "last_updated_at": "2020-06-23T21:05:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt4136774",
+        "plex": {
+          "guid": "5d9c08510aaccd001f8eefda",
+          "slug": "the-ministry-of-time"
+        },
+        "slug": "the-ministry-of-time",
+        "tmdb": 62099,
+        "tvdb": 292262,
+        "trakt": 96520
+      },
+      "year": 2015,
+      "title": "The Ministry of Time",
+      "aired_episodes": 42
+    }
+  },
+  {
+    "plays": 82,
+    "last_watched_at": "2020-06-03T01:00:00.000Z",
+    "last_updated_at": "2020-06-03T01:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt4532368",
+        "plex": {
+          "guid": "5d9c086708fddd001f299698",
+          "slug": "dcs-legends-of-tomorrow"
+        },
+        "slug": "dc-s-legends-of-tomorrow",
+        "tmdb": 62643,
+        "tvdb": 295760,
+        "trakt": 98898
+      },
+      "year": 2016,
+      "title": "DC's Legends of Tomorrow",
+      "aired_episodes": 110
+    }
+  },
+  {
+    "plays": 60,
+    "last_watched_at": "2020-04-03T07:00:00.000Z",
+    "last_updated_at": "2020-04-03T07:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt4975856",
+        "plex": {
+          "guid": "5d9f410e9dd5f4001e852375",
+          "slug": "future-man"
+        },
+        "slug": "future-man",
+        "tmdb": 73157,
+        "tvdb": 330997,
+        "trakt": 121492
+      },
+      "year": 2017,
+      "title": "Future Man",
+      "aired_episodes": 34
+    }
+  },
+  {
+    "plays": 13,
+    "last_watched_at": "2020-03-22T15:58:00.000Z",
+    "last_updated_at": "2020-03-22T15:58:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt10954274",
+        "plex": {
+          "guid": "5df5b931d0c35a001d581fb7",
+          "slug": "id-invaded"
+        },
+        "slug": "id-invaded",
+        "tmdb": 92602,
+        "tvdb": 370377,
+        "trakt": 153547
+      },
+      "year": 2020,
+      "title": "ID: INVADED",
+      "aired_episodes": 13
+    }
+  },
+  {
+    "plays": 18,
+    "last_watched_at": "2020-02-27T08:00:00.000Z",
+    "last_updated_at": "2020-02-27T08:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2261227",
+        "plex": {
+          "guid": "5d9c08d9ef619b00204823cb",
+          "slug": "altered-carbon"
+        },
+        "slug": "altered-carbon",
+        "tmdb": 68421,
+        "tvdb": 332331,
+        "trakt": 122265
+      },
+      "year": 2018,
+      "title": "Altered Carbon",
+      "aired_episodes": 18
+    }
+  },
+  {
+    "plays": 86,
+    "last_watched_at": "2020-01-29T02:00:00.000Z",
+    "last_updated_at": "2020-01-29T02:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2193021",
+        "plex": {
+          "guid": "5d9c086c02391c001f5891cf",
+          "slug": "arrow"
+        },
+        "slug": "arrow",
+        "tmdb": 1412,
+        "tvdb": 257655,
+        "trakt": 1403
+      },
+      "year": 2012,
+      "title": "Arrow",
+      "aired_episodes": 170
+    }
+  },
+  {
+    "plays": 45,
+    "last_watched_at": "2019-12-23T03:00:00.000Z",
+    "last_updated_at": "2019-12-23T03:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt4158110",
+        "plex": {
+          "guid": "5d9c08672192ba001f30f19f",
+          "slug": "mr-robot"
+        },
+        "slug": "mr-robot",
+        "tmdb": 62560,
+        "tvdb": 289590,
+        "trakt": 93720
+      },
+      "year": 2015,
+      "title": "Mr. Robot",
+      "aired_episodes": 45
+    }
+  },
+  {
+    "plays": 8,
+    "last_watched_at": "2019-12-20T08:00:00.000Z",
+    "last_updated_at": "2019-12-20T08:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt5180504",
+        "plex": {
+          "guid": "5d9c08e6ba6eb9001fbac2b1",
+          "slug": "the-witcher"
+        },
+        "slug": "the-witcher-2019",
+        "tmdb": 71912,
+        "tvdb": 362696,
+        "trakt": 138163
+      },
+      "year": 2019,
+      "title": "The Witcher",
+      "aired_episodes": 32
+    }
+  },
+  {
+    "plays": 9,
+    "last_watched_at": "2019-12-16T02:00:00.000Z",
+    "last_updated_at": "2019-12-16T02:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt7049682",
+        "plex": {
+          "guid": "5d9c0900705e7a001e6e81c3",
+          "slug": "watchmen"
+        },
+        "slug": "watchmen",
+        "tmdb": 79788,
+        "tvdb": 360733,
+        "trakt": 145026
+      },
+      "year": 2019,
+      "title": "Watchmen",
+      "aired_episodes": 9
+    }
+  },
+  {
+    "plays": 41,
+    "last_watched_at": "2019-12-12T16:46:00.000Z",
+    "last_updated_at": "2019-12-12T16:46:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2379308",
+        "plex": {
+          "guid": "5d9c0841ba6eb9001fb9f716",
+          "slug": "psycho-pass"
+        },
+        "slug": "psycho-pass",
+        "tmdb": 43865,
+        "tvdb": 262090,
+        "trakt": 43623
+      },
+      "year": 2012,
+      "title": "Psycho-Pass",
+      "aired_episodes": 41
+    }
+  },
+  {
+    "plays": 6,
+    "last_watched_at": "2019-09-06T02:02:00.000Z",
+    "last_updated_at": "2019-09-06T02:02:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt5952634",
+        "plex": {
+          "guid": "5e161e5ec176f9003fa4731a",
+          "slug": "the-spy"
+        },
+        "slug": "the-spy",
+        "tmdb": 91725,
+        "tvdb": 368109,
+        "trakt": 151429
+      },
+      "year": 2019,
+      "title": "The Spy",
+      "aired_episodes": 6
+    }
+  },
+  {
+    "plays": 18,
+    "last_watched_at": "2019-05-30T02:00:00.000Z",
+    "last_updated_at": "2019-05-30T02:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2452242",
+        "plex": {
+          "guid": "5d9c08d008fddd001f2a1fbe",
+          "slug": "happy"
+        },
+        "slug": "happy-2017",
+        "tmdb": 72339,
+        "tvdb": 328361,
+        "trakt": 118962
+      },
+      "year": 2017,
+      "title": "Happy!",
+      "aired_episodes": 18
+    }
+  },
+  {
+    "plays": 73,
+    "last_watched_at": "2019-05-20T01:00:00.000Z",
+    "last_updated_at": "2019-05-20T01:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0944947",
+        "plex": {
+          "guid": "5d9c086c46115600200aa2fe",
+          "slug": "game-of-thrones"
+        },
+        "slug": "game-of-thrones",
+        "tmdb": 1399,
+        "tvdb": 121361,
+        "trakt": 1390
+      },
+      "year": 2011,
+      "title": "Game of Thrones",
+      "aired_episodes": 73
+    }
+  },
+  {
+    "plays": 469,
+    "last_watched_at": "2019-05-17T00:00:00.000Z",
+    "last_updated_at": "2019-05-17T00:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0898266",
+        "plex": {
+          "guid": "5d9c086c02391c001f5891b3",
+          "slug": "the-big-bang-theory"
+        },
+        "slug": "the-big-bang-theory",
+        "tmdb": 1418,
+        "tvdb": 80379,
+        "trakt": 1409
+      },
+      "year": 2007,
+      "title": "The Big Bang Theory",
+      "aired_episodes": 279
+    }
+  },
+  {
+    "plays": 74,
+    "last_watched_at": "2019-04-04T16:30:00.000Z",
+    "last_updated_at": "2019-04-04T16:30:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1308089",
+        "plex": {
+          "guid": "5d9c0836ba6eb9001fb9e92b",
+          "slug": "a-certain-magical-index"
+        },
+        "slug": "a-certain-magical-index",
+        "tmdb": 30980,
+        "tvdb": 83322,
+        "trakt": 61091
+      },
+      "year": 2008,
+      "title": "A Certain Magical Index",
+      "aired_episodes": 74
+    }
+  },
+  {
+    "plays": 16,
+    "last_watched_at": "2019-03-22T07:00:00.000Z",
+    "last_updated_at": "2019-03-22T07:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt4635282",
+        "plex": {
+          "guid": "5d9c08136c3e37001ecd450e",
+          "slug": "the-oa"
+        },
+        "slug": "the-oa",
+        "tmdb": 69061,
+        "tvdb": 321060,
+        "trakt": 113835
+      },
+      "year": 2016,
+      "title": "The OA",
+      "aired_episodes": 16
+    }
+  },
+  {
+    "plays": 10,
+    "last_watched_at": "2019-03-21T02:00:00.000Z",
+    "last_updated_at": "2019-03-21T02:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt5924572",
+        "plex": {
+          "guid": "5d9c08e93c3f87001f358a31",
+          "slug": "deadly-class"
+        },
+        "slug": "deadly-class",
+        "tmdb": 75663,
+        "tvdb": 353717,
+        "trakt": 137157
+      },
+      "year": 2019,
+      "title": "Deadly Class",
+      "aired_episodes": 10
+    }
+  },
+  {
+    "plays": 20,
+    "last_watched_at": "2019-02-18T02:00:00.000Z",
+    "last_updated_at": "2019-02-18T02:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt4643084",
+        "plex": {
+          "guid": "5d9c0806e98e47001eb05c02",
+          "slug": "counterpart"
+        },
+        "slug": "counterpart",
+        "tmdb": 63646,
+        "tvdb": 337302,
+        "trakt": 102692
+      },
+      "year": 2017,
+      "title": "Counterpart",
+      "aired_episodes": 20
+    }
+  },
+  {
+    "plays": 34,
+    "last_watched_at": "2018-12-14T08:00:00.000Z",
+    "last_updated_at": "2018-12-14T08:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt5651844",
+        "plex": {
+          "guid": "5d9c0808e264b7001fc3a73d",
+          "slug": "travelers-2016"
+        },
+        "slug": "travelers-2016",
+        "tmdb": 67683,
+        "tvdb": 314544,
+        "trakt": 109913
+      },
+      "year": 2016,
+      "title": "Travelers",
+      "aired_episodes": 34
+    }
+  },
+  {
+    "plays": 16,
+    "last_watched_at": "2018-07-23T01:52:00.000Z",
+    "last_updated_at": "2018-07-23T01:52:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt6053538",
+        "plex": {
+          "guid": "5d9c08d108fddd001f2a20fb",
+          "slug": "ghosted"
+        },
+        "slug": "ghosted",
+        "tmdb": 71739,
+        "tvdb": 328568,
+        "trakt": 119059
+      },
+      "year": 2017,
+      "title": "Ghosted",
+      "aired_episodes": 16
+    }
+  },
+  {
+    "plays": 60,
+    "last_watched_at": "2018-07-06T04:00:00.000Z",
+    "last_updated_at": "2018-07-06T04:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt3148266",
+        "plex": {
+          "guid": "5d9c083d7b5c2e001e6578f9",
+          "slug": "12-monkeys"
+        },
+        "slug": "12-monkeys",
+        "tmdb": 60948,
+        "tvdb": 272644,
+        "trakt": 60485
+      },
+      "year": 2015,
+      "title": "12 Monkeys",
+      "aired_episodes": 47
+    }
+  },
+  {
+    "plays": 32,
+    "last_watched_at": "2018-07-05T20:00:00.000Z",
+    "last_updated_at": "2018-07-05T20:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt4122068",
+        "plex": {
+          "guid": "5d9c0869ba2e21001f1903b3",
+          "slug": "humans"
+        },
+        "slug": "humans",
+        "tmdb": 62822,
+        "tvdb": 292124,
+        "trakt": 96180
+      },
+      "year": 2015,
+      "title": "Humans",
+      "aired_episodes": 24
+    }
+  },
+  {
+    "plays": 24,
+    "last_watched_at": "2018-06-08T16:00:00.000Z",
+    "last_updated_at": "2018-06-08T16:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2431438",
+        "plex": {
+          "guid": "5d9c084e08fddd001f296f79",
+          "slug": "sense8"
+        },
+        "slug": "sense8",
+        "tmdb": 61664,
+        "tvdb": 268156,
+        "trakt": 70384
+      },
+      "year": 2015,
+      "title": "Sense8",
+      "aired_episodes": 24
+    }
+  },
+  {
+    "plays": 12,
+    "last_watched_at": "2017-12-24T14:24:00.000Z",
+    "last_updated_at": "2017-12-24T14:24:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt7484994",
+        "plex": {
+          "guid": "5d9c08d7ba6eb9001fbab43a",
+          "slug": "children-of-the-whales"
+        },
+        "slug": "children-of-the-whales",
+        "tmdb": 73017,
+        "tvdb": 332159,
+        "trakt": 122167
+      },
+      "year": 2017,
+      "title": "Children of the Whales",
+      "aired_episodes": 12
+    }
+  },
+  {
+    "plays": 18,
+    "last_watched_at": "2017-12-16T21:00:00.000Z",
+    "last_updated_at": "2017-12-16T21:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt4047038",
+        "plex": {
+          "guid": "5d9c08097d06d9001ffcf216",
+          "slug": "dirk-gentlys-holistic-detective-agency"
+        },
+        "slug": "dirk-gently-s-holistic-detective-agency",
+        "tmdb": 67773,
+        "tvdb": 312505,
+        "trakt": 108103
+      },
+      "year": 2016,
+      "title": "Dirk Gently's Holistic Detective Agency",
+      "aired_episodes": 18
+    }
+  },
+  {
+    "plays": 8,
+    "last_watched_at": "2017-11-11T02:00:00.000Z",
+    "last_updated_at": "2017-11-11T02:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt4154858",
+        "plex": {
+          "guid": "5d9c081008fddd001f291583",
+          "slug": "marvels-inhumans"
+        },
+        "slug": "marvel-s-inhumans",
+        "tmdb": 68716,
+        "tvdb": 320558,
+        "trakt": 113560
+      },
+      "year": 2017,
+      "title": "Marvel's Inhumans",
+      "aired_episodes": 8
+    }
+  },
+  {
+    "plays": 71,
+    "last_watched_at": "2017-09-18T02:00:00.000Z",
+    "last_updated_at": "2017-09-18T02:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2654620",
+        "plex": {
+          "guid": "5d9c085602391c001f5871c9",
+          "slug": "the-strain"
+        },
+        "slug": "the-strain",
+        "tmdb": 47640,
+        "tvdb": 276564,
+        "trakt": 47350
+      },
+      "year": 2014,
+      "title": "The Strain",
+      "aired_episodes": 46
+    }
+  },
+  {
+    "plays": 10,
+    "last_watched_at": "2017-08-25T02:00:00.000Z",
+    "last_updated_at": "2017-08-25T02:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt5639976",
+        "plex": {
+          "guid": "5d9c080e46115600200a7060",
+          "slug": "the-mist"
+        },
+        "slug": "the-mist",
+        "tmdb": 68315,
+        "tvdb": 326887,
+        "trakt": 118191
+      },
+      "year": 2017,
+      "title": "The Mist",
+      "aired_episodes": 10
+    }
+  },
+  {
+    "plays": 164,
+    "last_watched_at": "2017-05-31T01:00:00.000Z",
+    "last_updated_at": "2017-05-31T01:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0455275",
+        "plex": {
+          "guid": "5d9c0874cb3ffa001f1b5837",
+          "slug": "prison-break"
+        },
+        "slug": "prison-break",
+        "tmdb": 2288,
+        "tvdb": 360115,
+        "trakt": 2274
+      },
+      "year": 2005,
+      "title": "Prison Break",
+      "aired_episodes": 88
+    }
+  },
+  {
+    "plays": 500,
+    "last_watched_at": "2017-03-23T10:53:00.000Z",
+    "last_updated_at": "2017-03-23T10:53:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0988824",
+        "plex": {
+          "guid": "5d9c082a3c3f87001f34934e",
+          "slug": "naruto-shippuden"
+        },
+        "slug": "naruto-shippuden",
+        "tmdb": 31910,
+        "tvdb": 79824,
+        "trakt": 31770
+      },
+      "year": 2007,
+      "title": "Naruto Shippūden",
+      "aired_episodes": 500
+    }
+  },
+  {
+    "plays": 5,
+    "last_watched_at": "2017-03-19T22:00:00.000Z",
+    "last_updated_at": "2017-03-19T22:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt4939950",
+        "plex": {
+          "guid": "5d9c080be98e47001eb0627a",
+          "slug": "ss-gb"
+        },
+        "slug": "ss-gb",
+        "tmdb": 68003,
+        "tvdb": 323579,
+        "trakt": 116333
+      },
+      "year": 2017,
+      "title": "SS-GB",
+      "aired_episodes": 5
+    }
+  },
+  {
+    "plays": 1,
+    "last_watched_at": "2017-03-17T03:00:00.000Z",
+    "last_updated_at": "2017-03-17T03:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt6268052",
+        "plex": {
+          "guid": "5d9c08cce264b7001fc4a43c",
+          "slug": "oasis-2"
+        },
+        "slug": "oasis",
+        "tmdb": 70793,
+        "tvdb": 333672,
+        "trakt": 117642
+      },
+      "year": 2017,
+      "title": "Oasis",
+      "aired_episodes": 1
+    }
+  },
+  {
+    "plays": 8,
+    "last_watched_at": "2017-02-25T21:15:00.000Z",
+    "last_updated_at": "2017-02-25T21:15:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt3647998",
+        "plex": {
+          "guid": "5d9c0817e98e47001eb07658",
+          "slug": "taboo-2017"
+        },
+        "slug": "taboo-2017",
+        "tmdb": 65708,
+        "tvdb": 292157,
+        "trakt": 96212
+      },
+      "year": 2017,
+      "title": "Taboo",
+      "aired_episodes": 8
+    }
+  },
+  {
+    "plays": 528,
+    "last_watched_at": "2017-02-04T20:24:54.000Z",
+    "last_updated_at": "2017-02-04T20:24:54.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0182576",
+        "plex": {
+          "guid": "5d9c086c7d06d9001ffd279e",
+          "slug": "family-guy"
+        },
+        "slug": "family-guy",
+        "tmdb": 1434,
+        "tvdb": 75978,
+        "trakt": 1425
+      },
+      "year": 1999,
+      "title": "Family Guy",
+      "aired_episodes": 456
+    }
+  },
+  {
+    "plays": 10,
+    "last_watched_at": "2017-01-26T03:00:00.000Z",
+    "last_updated_at": "2017-01-26T03:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt4118466",
+        "plex": {
+          "guid": "5d9c080802391c001f57f6f6",
+          "slug": "incorporated"
+        },
+        "slug": "incorporated",
+        "tmdb": 67684,
+        "tvdb": 315177,
+        "trakt": 110287
+      },
+      "year": 2016,
+      "title": "Incorporated",
+      "aired_episodes": 10
+    }
+  },
+  {
+    "plays": 12,
+    "last_watched_at": "2017-01-15T22:30:00.000Z",
+    "last_updated_at": "2017-01-15T22:30:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1475582",
+        "plex": {
+          "guid": "5d9c08452df347001e3ae964",
+          "slug": "sherlock"
+        },
+        "slug": "sherlock",
+        "tmdb": 19885,
+        "tvdb": 176941,
+        "trakt": 19792
+      },
+      "year": 2010,
+      "title": "Sherlock",
+      "aired_episodes": 12
+    }
+  },
+  {
+    "plays": 49,
+    "last_watched_at": "2016-11-02T01:00:00.000Z",
+    "last_updated_at": "2016-11-02T01:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt3337194",
+        "plex": {
+          "guid": "5d9c083802391c001f5842a8",
+          "slug": "from-dusk-till-dawn-the-series"
+        },
+        "slug": "from-dusk-till-dawn-the-series",
+        "tmdb": 60626,
+        "tvdb": 276312,
+        "trakt": 60207
+      },
+      "year": 2014,
+      "title": "From Dusk Till Dawn: The Series",
+      "aired_episodes": 30
+    }
+  },
+  {
+    "plays": 10,
+    "last_watched_at": "2016-10-28T01:28:01.000Z",
+    "last_updated_at": "2016-10-28T01:28:01.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1851040",
+        "plex": {
+          "guid": "5d9c08282192ba001f308de1",
+          "slug": "powers-2015"
+        },
+        "slug": "powers",
+        "tmdb": 42531,
+        "tvdb": 286943,
+        "trakt": 81050
+      },
+      "year": 2015,
+      "title": "Powers",
+      "aired_episodes": 20
+    }
+  },
+  {
+    "plays": 40,
+    "last_watched_at": "2016-07-28T01:00:00.000Z",
+    "last_updated_at": "2016-07-28T01:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2618986",
+        "plex": {
+          "guid": "5d9c081f170e24001f2a7e66",
+          "slug": "wayward-pines"
+        },
+        "slug": "wayward-pines",
+        "tmdb": 53425,
+        "tvdb": 269750,
+        "trakt": 53085
+      },
+      "year": 2015,
+      "title": "Wayward Pines",
+      "aired_episodes": 20
+    }
+  },
+  {
+    "plays": 36,
+    "last_watched_at": "2016-04-26T04:00:00.000Z",
+    "last_updated_at": "2016-04-26T04:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt4422836",
+        "plex": {
+          "guid": "5d9c0868705e7a001e6db3ba",
+          "slug": "limitless"
+        },
+        "slug": "limitless",
+        "tmdb": 62687,
+        "tvdb": 295743,
+        "trakt": 99041
+      },
+      "year": 2015,
+      "title": "Limitless",
+      "aired_episodes": 22
+    }
+  },
+  {
+    "plays": 13,
+    "last_watched_at": "2016-04-20T14:15:04.000Z",
+    "last_updated_at": "2016-04-20T14:15:04.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2879552",
+        "plex": {
+          "guid": "5d9c081008fddd001f291600",
+          "slug": "11-22-63"
+        },
+        "slug": "11-22-63",
+        "tmdb": 64464,
+        "tvdb": 301824,
+        "trakt": 102771
+      },
+      "year": 2016,
+      "title": "11.22.63",
+      "aired_episodes": 8
+    }
+  },
+  {
+    "plays": 79,
+    "last_watched_at": "2016-03-21T04:27:07.000Z",
+    "last_updated_at": "2016-03-21T04:27:07.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1520211",
+        "plex": {
+          "guid": "5d9c07f7e98e47001eb03fc7",
+          "slug": "the-walking-dead"
+        },
+        "slug": "the-walking-dead",
+        "tmdb": 1402,
+        "tvdb": 153021,
+        "trakt": 1393
+      },
+      "year": 2010,
+      "title": "The Walking Dead",
+      "aired_episodes": 177
+    }
+  },
+  {
+    "plays": 77,
+    "last_watched_at": "2016-03-21T04:24:22.000Z",
+    "last_updated_at": "2016-03-21T04:24:22.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2149175",
+        "plex": {
+          "guid": "5d9c0869e98e47001eb0ee17",
+          "slug": "the-americans-2013"
+        },
+        "slug": "the-americans-2013",
+        "tmdb": 46533,
+        "tvdb": 261690,
+        "trakt": 46263
+      },
+      "year": 2013,
+      "title": "The Americans",
+      "aired_episodes": 75
+    }
+  },
+  {
+    "plays": 26,
+    "last_watched_at": "2016-02-22T06:12:53.000Z",
+    "last_updated_at": "2016-02-22T06:12:53.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt3205802",
+        "plex": {
+          "guid": "5d9c084008fddd001f295e58",
+          "slug": "how-to-get-away-with-murder"
+        },
+        "slug": "how-to-get-away-with-murder",
+        "tmdb": 61056,
+        "tvdb": 281620,
+        "trakt": 60576
+      },
+      "year": 2014,
+      "title": "How to Get Away with Murder",
+      "aired_episodes": 90
+    }
+  },
+  {
+    "plays": 22,
+    "last_watched_at": "2016-02-15T05:19:08.000Z",
+    "last_updated_at": "2016-02-15T05:19:08.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1441135",
+        "plex": {
+          "guid": "5d9c0836ba6eb9001fb9eb12",
+          "slug": "flashforward"
+        },
+        "slug": "flashforward",
+        "tmdb": 19092,
+        "tvdb": 84024,
+        "trakt": 19003
+      },
+      "year": 2009,
+      "title": "FlashForward",
+      "aired_episodes": 22
+    }
+  },
+  {
+    "plays": 22,
+    "last_watched_at": "2016-02-15T05:19:02.000Z",
+    "last_updated_at": "2016-02-15T05:19:02.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2660734",
+        "plex": {
+          "guid": "5d9c086d6c3e37001ecd7516",
+          "slug": "the-tomorrow-people-us"
+        },
+        "slug": "the-tomorrow-people-us",
+        "tmdb": 48860,
+        "tvdb": 268591,
+        "trakt": 48556
+      },
+      "year": 2013,
+      "title": "The Tomorrow People (US)",
+      "aired_episodes": 22
+    }
+  },
+  {
+    "plays": 13,
+    "last_watched_at": "2016-02-15T05:19:00.000Z",
+    "last_updated_at": "2016-02-15T05:19:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt3556944",
+        "plex": {
+          "guid": "5d9c083c46115600200a871b",
+          "slug": "heroes-reborn"
+        },
+        "slug": "heroes-reborn",
+        "tmdb": 60858,
+        "tvdb": 279201,
+        "trakt": 60413
+      },
+      "year": 2015,
+      "title": "Heroes Reborn",
+      "aired_episodes": 13
+    }
+  },
+  {
+    "plays": 26,
+    "last_watched_at": "2016-02-15T05:18:58.000Z",
+    "last_updated_at": "2016-02-15T05:18:58.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2758950",
+        "plex": {
+          "guid": "5d9c0848ba6eb9001fb9ff8a",
+          "slug": "helix"
+        },
+        "slug": "helix",
+        "tmdb": 58811,
+        "tvdb": 265912,
+        "trakt": 58424
+      },
+      "year": 2014,
+      "title": "Helix",
+      "aired_episodes": 26
+    }
+  },
+  {
+    "plays": 39,
+    "last_watched_at": "2016-02-15T05:18:53.000Z",
+    "last_updated_at": "2016-02-15T05:18:53.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1553656",
+        "plex": {
+          "guid": "5d9c0835e264b7001fc3ef98",
+          "slug": "under-the-dome"
+        },
+        "slug": "under-the-dome",
+        "tmdb": 46331,
+        "tvdb": 264492,
+        "trakt": 46073
+      },
+      "year": 2013,
+      "title": "Under the Dome",
+      "aired_episodes": 39
+    }
+  },
+  {
+    "plays": 81,
+    "last_watched_at": "2016-02-15T05:18:31.000Z",
+    "last_updated_at": "2016-02-15T05:18:31.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1358522",
+        "plex": {
+          "guid": "5d9c0821e98e47001eb08856",
+          "slug": "white-collar"
+        },
+        "slug": "white-collar",
+        "tmdb": 21510,
+        "tvdb": 108611,
+        "trakt": 21410
+      },
+      "year": 2009,
+      "title": "White Collar",
+      "aired_episodes": 81
+    }
+  },
+  {
+    "plays": 196,
+    "last_watched_at": "2016-02-15T05:18:26.000Z",
+    "last_updated_at": "2016-02-15T05:18:26.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1119644",
+        "plex": {
+          "guid": "5d9c0835170e24001f2a894c",
+          "slug": "fringe"
+        },
+        "slug": "fringe",
+        "tmdb": 1705,
+        "tvdb": 82066,
+        "trakt": 1693
+      },
+      "year": 2008,
+      "title": "Fringe",
+      "aired_episodes": 100
+    }
+  },
+  {
+    "plays": 208,
+    "last_watched_at": "2016-02-15T05:18:00.000Z",
+    "last_updated_at": "2016-02-15T05:18:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0460649",
+        "plex": {
+          "guid": "5d9c086b705e7a001e6dbda3",
+          "slug": "how-i-met-your-mother"
+        },
+        "slug": "how-i-met-your-mother",
+        "tmdb": 1100,
+        "tvdb": 75760,
+        "trakt": 1095
+      },
+      "year": 2005,
+      "title": "How I Met Your Mother",
+      "aired_episodes": 208
+    }
+  },
+  {
+    "plays": 42,
+    "last_watched_at": "2016-02-15T05:18:00.000Z",
+    "last_updated_at": "2016-02-15T05:18:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2070791",
+        "plex": {
+          "guid": "5d9c086c02391c001f5891cb",
+          "slug": "revolution"
+        },
+        "slug": "revolution",
+        "tmdb": 1410,
+        "tvdb": 258823,
+        "trakt": 1401
+      },
+      "year": 2012,
+      "title": "Revolution",
+      "aired_episodes": 42
+    }
+  },
+  {
+    "plays": 78,
+    "last_watched_at": "2016-02-15T05:18:00.000Z",
+    "last_updated_at": "2016-02-15T05:18:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0813715",
+        "plex": {
+          "guid": "5d9c086c705e7a001e6dc3ea",
+          "slug": "heroes"
+        },
+        "slug": "heroes",
+        "tmdb": 1639,
+        "tvdb": 79501,
+        "trakt": 1628
+      },
+      "year": 2006,
+      "title": "Heroes",
+      "aired_episodes": 78
+    }
+  },
+  {
+    "plays": 39,
+    "last_watched_at": "2016-02-15T05:17:32.000Z",
+    "last_updated_at": "2016-02-15T05:17:32.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2543312",
+        "plex": {
+          "guid": "5d9c07ea2192ba001f302993",
+          "slug": "halt-and-catch-fire"
+        },
+        "slug": "halt-and-catch-fire",
+        "tmdb": 59659,
+        "tvdb": 271910,
+        "trakt": 59262
+      },
+      "year": 2014,
+      "title": "Halt and Catch Fire",
+      "aired_episodes": 40
+    }
+  },
+  {
+    "plays": 13,
+    "last_watched_at": "2016-02-15T05:17:26.000Z",
+    "last_updated_at": "2016-02-15T05:17:26.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2357547",
+        "plex": {
+          "guid": "5d9c08522192ba001f30cdfe",
+          "slug": "marvels-jessica-jones"
+        },
+        "slug": "marvel-s-jessica-jones",
+        "tmdb": 38472,
+        "tvdb": 284190,
+        "trakt": 79385
+      },
+      "year": 2015,
+      "title": "Marvel's Jessica Jones",
+      "aired_episodes": 39
+    }
+  },
+  {
+    "plays": 51,
+    "last_watched_at": "2016-02-15T05:17:03.000Z",
+    "last_updated_at": "2016-02-15T05:17:03.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt3155320",
+        "plex": {
+          "guid": "5d9c083a170e24001f2a8c7c",
+          "slug": "extant"
+        },
+        "slug": "extant",
+        "tmdb": 58111,
+        "tvdb": 272127,
+        "trakt": 57735
+      },
+      "year": 2014,
+      "title": "Extant",
+      "aired_episodes": 26
+    }
+  },
+  {
+    "plays": 8,
+    "last_watched_at": "2016-02-15T05:17:00.000Z",
+    "last_updated_at": "2016-02-15T05:17:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2356777",
+        "plex": {
+          "guid": "5d9c086acb3ffa001f1b49d1",
+          "slug": "true-detective"
+        },
+        "slug": "true-detective",
+        "tmdb": 46648,
+        "tvdb": 270633,
+        "trakt": 46375
+      },
+      "year": 2014,
+      "title": "True Detective",
+      "aired_episodes": 30
+    }
+  },
+  {
+    "plays": 54,
+    "last_watched_at": "2016-02-15T05:16:59.000Z",
+    "last_updated_at": "2016-02-15T05:16:59.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2094262",
+        "plex": {
+          "guid": "5d9c0855ba2e21001f18fa8b",
+          "slug": "da-vincis-demons"
+        },
+        "slug": "da-vinci-s-demons",
+        "tmdb": 40293,
+        "tvdb": 259669,
+        "trakt": 40108
+      },
+      "year": 2013,
+      "title": "Da Vinci's Demons",
+      "aired_episodes": 28
+    }
+  },
+  {
+    "plays": 116,
+    "last_watched_at": "2016-02-15T05:16:50.000Z",
+    "last_updated_at": "2016-02-15T05:16:50.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1796960",
+        "plex": {
+          "guid": "5d9c086c46115600200aa30a",
+          "slug": "homeland"
+        },
+        "slug": "homeland",
+        "tmdb": 1407,
+        "tvdb": 247897,
+        "trakt": 1398
+      },
+      "year": 2011,
+      "title": "Homeland",
+      "aired_episodes": 96
+    }
+  },
+  {
+    "plays": 30,
+    "last_watched_at": "2016-02-15T05:16:12.000Z",
+    "last_updated_at": "2016-02-15T05:16:12.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2017109",
+        "plex": {
+          "guid": "5d9c08624eefaa001f5dbd0f",
+          "slug": "banshee"
+        },
+        "slug": "banshee",
+        "tmdb": 41727,
+        "tvdb": 259765,
+        "trakt": 41522
+      },
+      "year": 2013,
+      "title": "Banshee",
+      "aired_episodes": 38
+    }
+  },
+  {
+    "plays": 13,
+    "last_watched_at": "2016-02-15T05:16:07.000Z",
+    "last_updated_at": "2016-02-15T05:16:07.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt3322312",
+        "plex": {
+          "guid": "5d9c084f02391c001f586760",
+          "slug": "marvels-daredevil"
+        },
+        "slug": "marvel-s-daredevil",
+        "tmdb": 61889,
+        "tvdb": 281662,
+        "trakt": 77938
+      },
+      "year": 2015,
+      "title": "Marvel's Daredevil",
+      "aired_episodes": 39
+    }
+  },
+  {
+    "plays": 215,
+    "last_watched_at": "2016-02-15T05:16:00.000Z",
+    "last_updated_at": "2016-02-15T05:16:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1439629",
+        "plex": {
+          "guid": "5d9c082f7b5c2e001e65675b",
+          "slug": "community"
+        },
+        "slug": "community",
+        "tmdb": 18347,
+        "tvdb": 94571,
+        "trakt": 18265
+      },
+      "year": 2009,
+      "title": "Community",
+      "aired_episodes": 110
+    }
+  },
+  {
+    "plays": 23,
+    "last_watched_at": "2016-02-15T05:16:00.000Z",
+    "last_updated_at": "2016-02-15T05:16:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2442560",
+        "plex": {
+          "guid": "5d9c0835ffd9ef001e98fad7",
+          "slug": "peaky-blinders"
+        },
+        "slug": "peaky-blinders",
+        "tmdb": 60574,
+        "tvdb": 270915,
+        "trakt": 60158
+      },
+      "year": 2013,
+      "title": "Peaky Blinders",
+      "aired_episodes": 36
+    }
+  },
+  {
+    "plays": 39,
+    "last_watched_at": "2016-02-15T05:15:48.000Z",
+    "last_updated_at": "2016-02-15T05:15:48.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1856010",
+        "plex": {
+          "guid": "5d9c086c3c3f87001f34f648",
+          "slug": "house-of-cards-us"
+        },
+        "slug": "house-of-cards",
+        "tmdb": 1425,
+        "tvdb": 262980,
+        "trakt": 1416
+      },
+      "year": 2013,
+      "title": "House of Cards",
+      "aired_episodes": 73
+    }
+  },
+  {
+    "plays": 11,
+    "last_watched_at": "2016-02-15T05:14:00.000Z",
+    "last_updated_at": "2016-02-15T05:14:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt3475734",
+        "plex": {
+          "guid": "5d9c084ce98e47001eb0c0b7",
+          "slug": "marvels-agent-carter"
+        },
+        "slug": "marvel-s-agent-carter",
+        "tmdb": 61550,
+        "tvdb": 281485,
+        "trakt": 77677
+      },
+      "year": 2015,
+      "title": "Marvel's Agent Carter",
+      "aired_episodes": 18
+    }
+  },
+  {
+    "plays": 183,
+    "last_watched_at": "2016-02-15T05:13:19.000Z",
+    "last_updated_at": "2016-02-15T05:13:19.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1124373",
+        "plex": {
+          "guid": "5d9c086c02391c001f5891d3",
+          "slug": "sons-of-anarchy"
+        },
+        "slug": "sons-of-anarchy",
+        "tmdb": 1409,
+        "tvdb": 82696,
+        "trakt": 1400
+      },
+      "year": 2008,
+      "title": "Sons of Anarchy",
+      "aired_episodes": 92
+    }
+  },
+  {
+    "plays": 2,
+    "last_watched_at": "2016-02-15T05:13:19.000Z",
+    "last_updated_at": "2016-02-15T05:13:19.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2741602",
+        "plex": {
+          "guid": "5d9c0854d4f2a9001f7ffda2",
+          "slug": "the-blacklist"
+        },
+        "slug": "the-blacklist",
+        "tmdb": 46952,
+        "tvdb": 266189,
+        "trakt": 46676
+      },
+      "year": 2013,
+      "title": "The Blacklist",
+      "aired_episodes": 218
+    }
+  },
+  {
+    "plays": 26,
+    "last_watched_at": "2016-02-15T05:13:19.000Z",
+    "last_updated_at": "2016-02-15T05:13:19.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2395695",
+        "plex": {
+          "guid": "5d9c083b02391c001f584619",
+          "slug": "cosmos-2014"
+        },
+        "slug": "cosmos-2014",
+        "tmdb": 58474,
+        "tvdb": 260586,
+        "trakt": 71041
+      },
+      "year": 2014,
+      "title": "Cosmos",
+      "aired_episodes": 26
+    }
+  },
+  {
+    "plays": 12,
+    "last_watched_at": "2016-02-15T05:13:00.000Z",
+    "last_updated_at": "2016-02-15T05:13:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2384811",
+        "plex": {
+          "guid": "5d9c0838cb3ffa001f1b31d6",
+          "slug": "utopia"
+        },
+        "slug": "utopia",
+        "tmdb": 46511,
+        "tvdb": 264991,
+        "trakt": 46241
+      },
+      "year": 2013,
+      "title": "Utopia",
+      "aired_episodes": 12
+    }
+  },
+  {
+    "plays": 42,
+    "last_watched_at": "2015-10-10T01:00:00.000Z",
+    "last_updated_at": "2015-10-10T01:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1954347",
+        "plex": {
+          "guid": "5d9c082fe264b7001fc3e51c",
+          "slug": "continuum"
+        },
+        "slug": "continuum",
+        "tmdb": 43020,
+        "tvdb": 258171,
+        "trakt": 42793
+      },
+      "year": 2012,
+      "title": "Continuum",
+      "aired_episodes": 42
+    }
+  },
+  {
+    "plays": 10,
+    "last_watched_at": "2015-05-08T02:00:00.000Z",
+    "last_updated_at": "2015-05-08T02:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt3597606",
+        "plex": {
+          "guid": "5d9c0851d4f2a9001f7ffca1",
+          "slug": "dig"
+        },
+        "slug": "dig",
+        "tmdb": 62120,
+        "tvdb": 275278,
+        "trakt": 76760
+      },
+      "year": 2015,
+      "title": "DIG",
+      "aired_episodes": 10
+    }
+  },
+  {
+    "plays": 13,
+    "last_watched_at": "2014-05-22T01:30:00.000Z",
+    "last_updated_at": "2014-05-22T01:30:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2727600",
+        "plex": {
+          "guid": "5d9c082b02391c001f582dc5",
+          "slug": "mixology"
+        },
+        "slug": "mixology",
+        "tmdb": 51402,
+        "tvdb": 269649,
+        "trakt": 70722
+      },
+      "year": 2014,
+      "title": "Mixology",
+      "aired_episodes": 13
+    }
+  },
+  {
+    "plays": 13,
+    "last_watched_at": "2014-03-03T05:00:00.000Z",
+    "last_updated_at": "2014-03-03T05:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2654580",
+        "plex": {
+          "guid": "5d9c082802391c001f58299b",
+          "slug": "almost-human"
+        },
+        "slug": "almost-human",
+        "tmdb": 51019,
+        "tvdb": 267702,
+        "trakt": 50696
+      },
+      "year": 2013,
+      "title": "Almost Human",
+      "aired_episodes": 13
+    }
+  },
+  {
+    "plays": 62,
+    "last_watched_at": "2014-02-07T14:00:42.000Z",
+    "last_updated_at": "2014-02-07T14:00:42.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0903747",
+        "plex": {
+          "guid": "5d9c083402391c001f583d09",
+          "slug": "breaking-bad"
+        },
+        "slug": "breaking-bad",
+        "tmdb": 1396,
+        "tvdb": 81189,
+        "trakt": 1388
+      },
+      "year": 2008,
+      "title": "Breaking Bad",
+      "aired_episodes": 62
+    }
+  },
+  {
+    "plays": 20,
+    "last_watched_at": "2014-02-02T21:00:00.000Z",
+    "last_updated_at": "2014-02-02T21:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2180271",
+        "plex": {
+          "guid": "5d9c0830d4f2a9001f7feb3b",
+          "slug": "real-humans"
+        },
+        "slug": "real-humans",
+        "tmdb": 43058,
+        "tvdb": 254367,
+        "trakt": 42831
+      },
+      "year": 2012,
+      "title": "Real Humans",
+      "aired_episodes": 20
+    }
+  },
+  {
+    "plays": 37,
+    "last_watched_at": "2013-12-11T22:00:00.000Z",
+    "last_updated_at": "2013-12-11T22:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1548850",
+        "plex": {
+          "guid": "5d9c084eba6eb9001fba0699",
+          "slug": "misfits"
+        },
+        "slug": "misfits",
+        "tmdb": 31295,
+        "tvdb": 124051,
+        "trakt": 31159
+      },
+      "year": 2009,
+      "title": "Misfits",
+      "aired_episodes": 37
+    }
+  },
+  {
+    "plays": 100,
+    "last_watched_at": "2013-05-21T00:30:00.000Z",
+    "last_updated_at": "2013-05-21T00:30:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0790772",
+        "plex": {
+          "guid": "5d9c08772192ba001f312226",
+          "slug": "rules-of-engagement"
+        },
+        "slug": "rules-of-engagement",
+        "tmdb": 2755,
+        "tvdb": 79842,
+        "trakt": 2737
+      },
+      "year": 2007,
+      "title": "Rules of Engagement",
+      "aired_episodes": 100
+    }
+  },
+  {
+    "plays": 26,
+    "last_watched_at": "2013-05-11T01:00:00.000Z",
+    "last_updated_at": "2013-05-11T01:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1821681",
+        "plex": {
+          "guid": "5d9c081c3c3f87001f347abf",
+          "slug": "touch-2012"
+        },
+        "slug": "touch-2012",
+        "tmdb": 39510,
+        "tvdb": 248935,
+        "trakt": 39337
+      },
+      "year": 2012,
+      "title": "Touch",
+      "aired_episodes": 26
+    }
+  },
+  {
+    "plays": 23,
+    "last_watched_at": "2012-04-30T02:43:00.000Z",
+    "last_updated_at": "2012-04-30T02:43:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1590961",
+        "plex": {
+          "guid": "5d9c0859e98e47001eb0d5c1",
+          "slug": "breakout-kings"
+        },
+        "slug": "breakout-kings",
+        "tmdb": 32861,
+        "tvdb": 219341,
+        "trakt": 32720
+      },
+      "year": 2011,
+      "title": "Breakout Kings",
+      "aired_episodes": 23
+    }
+  },
+  {
+    "plays": 13,
+    "last_watched_at": "2012-03-27T01:00:00.000Z",
+    "last_updated_at": "2012-03-27T01:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1728102",
+        "plex": {
+          "guid": "5d9c082208fddd001f2932e5",
+          "slug": "alcatraz"
+        },
+        "slug": "alcatraz",
+        "tmdb": 35339,
+        "tvdb": 248646,
+        "trakt": 35187
+      },
+      "year": 2012,
+      "title": "Alcatraz",
+      "aired_episodes": 13
+    }
+  },
+  {
+    "plays": 22,
+    "last_watched_at": "2012-03-21T15:00:00.000Z",
+    "last_updated_at": "2012-03-21T15:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt2122656",
+        "plex": {
+          "guid": "5d9c08324eefaa001f5d7ea9",
+          "slug": "guilty-crown"
+        },
+        "slug": "guilty-crown",
+        "tmdb": 43125,
+        "tvdb": 252471,
+        "trakt": 42897
+      },
+      "year": 2011,
+      "title": "Guilty Crown",
+      "aired_episodes": 22
+    }
+  },
+  {
+    "plays": 11,
+    "last_watched_at": "2011-12-20T01:00:00.000Z",
+    "last_updated_at": "2011-12-20T01:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1641349",
+        "plex": {
+          "guid": "5d9c07faec357c001f9a88ef",
+          "slug": "terra-nova"
+        },
+        "slug": "terra-nova",
+        "tmdb": 32754,
+        "tvdb": 164091,
+        "trakt": 32613
+      },
+      "year": 2011,
+      "title": "Terra Nova",
+      "aired_episodes": 11
+    }
+  },
+  {
+    "plays": 24,
+    "last_watched_at": "2011-11-29T02:30:00.000Z",
+    "last_updated_at": "2011-11-29T02:30:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1255913",
+        "plex": {
+          "guid": "5d9c084ce264b7001fc4070a",
+          "slug": "bored-to-death"
+        },
+        "slug": "bored-to-death",
+        "tmdb": 31078,
+        "tvdb": 104641,
+        "trakt": 30943
+      },
+      "year": 2009,
+      "title": "Bored to Death",
+      "aired_episodes": 24
+    }
+  },
+  {
+    "plays": 24,
+    "last_watched_at": "2011-09-13T15:24:00.000Z",
+    "last_updated_at": "2011-09-13T15:24:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1910272",
+        "plex": {
+          "guid": "5d9c08273c3f87001f348ce9",
+          "slug": "steinsgate"
+        },
+        "slug": "steins-gate",
+        "tmdb": 42509,
+        "tvdb": 244061,
+        "trakt": 42285
+      },
+      "year": 2011,
+      "title": "Steins;Gate",
+      "aired_episodes": 24
+    }
+  },
+  {
+    "plays": 64,
+    "last_watched_at": "2010-07-03T15:25:00.000Z",
+    "last_updated_at": "2010-07-03T15:25:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1355642",
+        "plex": {
+          "guid": "5d9c0830e264b7001fc3e6bd",
+          "slug": "fullmetal-alchemist-brotherhood"
+        },
+        "slug": "fullmetal-alchemist-brotherhood",
+        "tmdb": 31911,
+        "tvdb": 85249,
+        "trakt": 31771
+      },
+      "year": 2009,
+      "title": "Fullmetal Alchemist: Brotherhood",
+      "aired_episodes": 64
+    }
+  },
+  {
+    "plays": 44,
+    "last_watched_at": "2010-05-23T00:00:00.000Z",
+    "last_updated_at": "2010-05-23T00:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0844653",
+        "plex": {
+          "guid": "5d9c07f208fddd001f28eacc",
+          "slug": "legend-of-the-seeker"
+        },
+        "slug": "legend-of-the-seeker",
+        "tmdb": 7704,
+        "tvdb": 82672,
+        "trakt": 7659
+      },
+      "year": 2008,
+      "title": "Legend of the Seeker",
+      "aired_episodes": 44
+    }
+  },
+  {
+    "plays": 37,
+    "last_watched_at": "2009-12-24T15:00:00.000Z",
+    "last_updated_at": "2009-12-24T15:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0995941",
+        "plex": {
+          "guid": "5d9c08262df347001e3ac11d",
+          "slug": "darker-than-black"
+        },
+        "slug": "darker-than-black",
+        "tmdb": 31718,
+        "tvdb": 80042,
+        "trakt": 31580
+      },
+      "year": 2007,
+      "title": "DARKER THAN BLACK",
+      "aired_episodes": 37
+    }
+  },
+  {
+    "plays": 24,
+    "last_watched_at": "2009-06-21T12:24:00.000Z",
+    "last_updated_at": "2009-06-21T12:24:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1394286",
+        "plex": {
+          "guid": "5d9c0834170e24001f2a8856",
+          "slug": "chrome-shelled-regios"
+        },
+        "slug": "chrome-shelled-regios",
+        "tmdb": 43318,
+        "tvdb": 84677,
+        "trakt": 43087
+      },
+      "year": 2009,
+      "title": "Chrome Shelled Regios",
+      "aired_episodes": 24
+    }
+  },
+  {
+    "plays": 31,
+    "last_watched_at": "2009-04-11T00:00:00.000Z",
+    "last_updated_at": "2009-04-11T00:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0851851",
+        "plex": {
+          "guid": "5d9c080cba6eb9001fb9a770",
+          "slug": "terminator-the-sarah-connor-chronicles"
+        },
+        "slug": "terminator-the-sarah-connor-chronicles",
+        "tmdb": 433,
+        "tvdb": 80344,
+        "trakt": 432
+      },
+      "year": 2008,
+      "title": "Terminator: The Sarah Connor Chronicles",
+      "aired_episodes": 31
+    }
+  },
+  {
+    "plays": 73,
+    "last_watched_at": "2009-03-21T03:32:00.000Z",
+    "last_updated_at": "2009-03-21T03:32:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0407362",
+        "plex": {
+          "guid": "5d9c08cdba6eb9001fbaa78e",
+          "slug": "battlestar-galactica-1"
+        },
+        "slug": "battlestar-galactica-2004",
+        "tmdb": 1972,
+        "tvdb": 73545,
+        "trakt": 1959
+      },
+      "year": 2004,
+      "title": "Battlestar Galactica",
+      "aired_episodes": 73
+    }
+  },
+  {
+    "plays": 27,
+    "last_watched_at": "2007-09-29T15:00:00.000Z",
+    "last_updated_at": "2007-09-29T15:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0948103",
+        "plex": {
+          "guid": "5d9c08292192ba001f309096",
+          "slug": "gurren-lagann"
+        },
+        "slug": "gurren-lagann",
+        "tmdb": 21729,
+        "tvdb": 80096,
+        "trakt": 21628
+      },
+      "year": 2007,
+      "title": "Gurren Lagann",
+      "aired_episodes": 27
+    }
+  },
+  {
+    "plays": 26,
+    "last_watched_at": "2007-09-24T15:23:00.000Z",
+    "last_updated_at": "2007-09-24T15:23:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0985344",
+        "plex": {
+          "guid": "5d9c08682192ba001f30f3c8",
+          "slug": "claymore"
+        },
+        "slug": "claymore",
+        "tmdb": 34791,
+        "tvdb": 79995,
+        "trakt": 34642
+      },
+      "year": 2007,
+      "title": "Claymore",
+      "aired_episodes": 26
+    }
+  },
+  {
+    "plays": 12,
+    "last_watched_at": "2007-09-05T15:24:00.000Z",
+    "last_updated_at": "2007-09-05T15:24:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt1048049",
+        "plex": {
+          "guid": "5d9c0807e98e47001eb05f2c",
+          "slug": "devil-may-cry"
+        },
+        "slug": "devil-may-cry",
+        "tmdb": 12577,
+        "tvdb": 80224,
+        "trakt": 12522
+      },
+      "year": 2007,
+      "title": "Devil May Cry",
+      "aired_episodes": 12
+    }
+  },
+  {
+    "plays": 37,
+    "last_watched_at": "2007-06-26T16:00:00.000Z",
+    "last_updated_at": "2007-06-26T16:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0877057",
+        "plex": {
+          "guid": "5d9c086b02391c001f588f11",
+          "slug": "death-note"
+        },
+        "slug": "death-note",
+        "tmdb": 13916,
+        "tvdb": 79481,
+        "trakt": 13855
+      },
+      "year": 2006,
+      "title": "Death Note",
+      "aired_episodes": 37
+    }
+  },
+  {
+    "plays": 222,
+    "last_watched_at": "2007-02-07T15:00:00.000Z",
+    "last_updated_at": "2007-02-07T15:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0409591",
+        "plex": {
+          "guid": "5d9c082ee264b7001fc3e3b6",
+          "slug": "naruto"
+        },
+        "slug": "naruto",
+        "tmdb": 46260,
+        "tvdb": 78857,
+        "trakt": 46003
+      },
+      "year": 2002,
+      "title": "Naruto",
+      "aired_episodes": 220
+    }
+  },
+  {
+    "plays": 200,
+    "last_watched_at": "2006-05-19T00:00:00.000Z",
+    "last_updated_at": "2006-05-19T00:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0165598",
+        "plex": {
+          "guid": "5d9c07fe7d06d9001ffce9b3",
+          "slug": "that-70s-show"
+        },
+        "slug": "that-70s-show",
+        "tmdb": 52,
+        "tvdb": 73787,
+        "trakt": 52
+      },
+      "year": 1998,
+      "title": "That '70s Show",
+      "aired_episodes": 200
+    }
+  },
+  {
+    "plays": 98,
+    "last_watched_at": "2005-05-14T00:43:00.000Z",
+    "last_updated_at": "2005-05-14T00:43:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0244365",
+        "plex": {
+          "guid": "5d9c08041cae62001f748e14",
+          "slug": "star-trek-enterprise"
+        },
+        "slug": "star-trek-enterprise",
+        "tmdb": 314,
+        "tvdb": 73893,
+        "trakt": 313
+      },
+      "year": 2001,
+      "title": "Star Trek: Enterprise",
+      "aired_episodes": 98
+    }
+  },
+  {
+    "plays": 2,
+    "last_watched_at": "2003-12-09T06:30:00.000Z",
+    "last_updated_at": "2003-12-09T06:30:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0314979",
+        "plex": {
+          "guid": "5d9c08cdba6eb9001fbaa78e",
+          "slug": "battlestar-galactica-1"
+        },
+        "slug": "battlestar-galactica-2003",
+        "tmdb": 71365,
+        "tvdb": null,
+        "trakt": 173344
+      },
+      "year": 2003,
+      "title": "Battlestar Galactica",
+      "aired_episodes": 2
+    }
+  },
+  {
+    "plays": 543,
+    "last_watched_at": "2003-04-06T15:00:00.000Z",
+    "last_updated_at": "2003-04-06T15:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0121220",
+        "plex": {
+          "guid": "5d9c080fba6eb9001fb9aa70",
+          "slug": "dragon-ball-z"
+        },
+        "slug": "dragon-ball-z",
+        "tmdb": 12971,
+        "tvdb": 81472,
+        "trakt": 12915
+      },
+      "year": 1989,
+      "title": "Dragon Ball Z",
+      "aired_episodes": 291
+    }
+  },
+  {
+    "plays": 169,
+    "last_watched_at": "2001-05-24T01:00:00.000Z",
+    "last_updated_at": "2001-05-24T01:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0112178",
+        "plex": {
+          "guid": "5d9c0871ffd9ef001e995363",
+          "slug": "star-trek-voyager"
+        },
+        "slug": "star-trek-voyager",
+        "tmdb": 1855,
+        "tvdb": 74550,
+        "trakt": 1843
+      },
+      "year": 1995,
+      "title": "Star Trek: Voyager",
+      "aired_episodes": 169
+    }
+  },
+  {
+    "plays": 174,
+    "last_watched_at": "1999-06-02T04:00:00.000Z",
+    "last_updated_at": "1999-06-02T04:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0106145",
+        "plex": {
+          "guid": "5d9c0819ba6eb9001fb9bde2",
+          "slug": "star-trek-deep-space-nine"
+        },
+        "slug": "star-trek-deep-space-nine",
+        "tmdb": 580,
+        "tvdb": 72073,
+        "trakt": 579
+      },
+      "year": 1993,
+      "title": "Star Trek: Deep Space Nine",
+      "aired_episodes": 174
+    }
+  },
+  {
+    "plays": 26,
+    "last_watched_at": "1999-04-24T08:25:00.000Z",
+    "last_updated_at": "1999-04-24T08:25:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0213338",
+        "plex": {
+          "guid": "5d9c084b4eefaa001f5d9d7e",
+          "slug": "cowboy-bebop"
+        },
+        "slug": "cowboy-bebop",
+        "tmdb": 30991,
+        "tvdb": 76885,
+        "trakt": 30857
+      },
+      "year": 1998,
+      "title": "Cowboy Bebop",
+      "aired_episodes": 26
+    }
+  },
+  {
+    "plays": 176,
+    "last_watched_at": "1994-05-24T01:00:00.000Z",
+    "last_updated_at": "1994-05-24T01:00:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0092455",
+        "plex": {
+          "guid": "5d9c0819705e7a001e6d2a1a",
+          "slug": "star-trek-the-next-generation"
+        },
+        "slug": "star-trek-the-next-generation",
+        "tmdb": 655,
+        "tvdb": 71470,
+        "trakt": 653
+      },
+      "year": 1987,
+      "title": "Star Trek: The Next Generation",
+      "aired_episodes": 176
+    }
+  },
+  {
+    "plays": 153,
+    "last_watched_at": "1989-04-18T15:25:00.000Z",
+    "last_updated_at": "1989-04-18T15:25:00.000Z",
+    "reset_at": null,
+    "show": {
+      "ids": {
+        "imdb": "tt0088509",
+        "plex": {
+          "guid": "5d9c0808ffd9ef001e98b2cc",
+          "slug": "dragon-ball"
+        },
+        "slug": "dragon-ball",
+        "tmdb": 12609,
+        "tvdb": 76666,
+        "trakt": 12553
+      },
+      "year": 1986,
+      "title": "Dragon Ball",
+      "aired_episodes": 153
+    }
+  }
+]
